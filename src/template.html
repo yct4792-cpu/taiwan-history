@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-lang="zh" data-mode="light">
+<head>
+<meta charset="utf-8">
+<title>台湾全史</title>
+<meta name="claude:search" content="手机可读的台湾历史网页：史前与原住民、荷西、明郑、清治、日治、中华民国、民主化至今，含时间线、人物关系图、故事、地图、经济与两岸关系，中英切换。History of Taiwan.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f4f8f7">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="台湾全史">
+<!--PWA-->
+<style>
+/* layout: sticky title + language, one scrolling column, five bottom tabs */
+:root{--bg:#f4f8f7;--card:#ffffff;--ink:#152a2b;--mute:#55706f;--line:#d5e3e1;--accent:#0f6e6a;--copper:#b4521c;--teal:#2f6fb0;--soft:#e2f1ef;
+--f:-apple-system,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;--m:ui-monospace,monospace;color-scheme:light}
+:root[data-mode="dark"]{--bg:#0e1b1c;--card:#16282a;--ink:#e6f0ef;--mute:#93aeac;--line:#294345;--accent:#56c9c0;--copper:#f0a06a;--teal:#7db8f0;--soft:#1e3739;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 var(--f)}
+body{padding-bottom:110px;overflow-x:hidden}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:env(safe-area-inset-top) 0 0}
+header .wrap{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+h1{font-size:17px;margin:0;flex:1 1 150px;line-height:1.25;text-wrap:balance}
+button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px;cursor:pointer}
+button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.seg{display:flex;gap:4px}.seg button{padding:5px 8px;font-size:13px}
+h2{font-size:21px;margin:22px 0 6px;text-wrap:balance}h3{font-size:16px;margin:20px 0 8px}
+p{margin:4px 0}.mute{color:var(--mute);font-size:13px}
+.zh{display:block}.en{display:block}
+.i .zh,.i .en{display:inline}.i .en+.zh::before{content:" · "}
+[data-lang="zh"] .en,[data-lang="en"] .zh{display:none}
+[data-lang="zh"] .i .en+.zh::before{content:""}
+[data-lang="both"] p .zh,[data-lang="both"] .sub .zh{color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:4px 0;scrollbar-width:none}.chips button{white-space:nowrap;font-size:13px;border-radius:99px}
+input[type=search]{width:100%;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 12px;margin:6px 0}
+.tl{border-left:2px solid var(--line);margin-left:6px;padding-left:16px}
+.ev{position:relative;margin:14px 0}
+.ev::before{content:"";position:absolute;left:-23px;top:5px;width:8px;height:8px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.ev.key::before{background:var(--copper);border-color:var(--copper);width:10px;height:10px;left:-24px}
+.yr{font:500 13px var(--m);color:var(--copper)}
+.ev b,.card b{display:block}.i b,b.i{display:inline}
+.era{font-size:18px;margin:24px 0 4px}
+.tag{font:500 11px var(--m);border:1px solid var(--line);border-radius:4px;padding:1px 5px;color:var(--mute);white-space:nowrap}
+.tree{list-style:none;padding:0;margin:0}.tree .tree{margin-left:10px;border-left:2px solid var(--line);padding-left:10px}
+.node{display:inline-block;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:4px 10px;margin:4px 0}
+.node b{font-size:14px}.node span{font-size:12px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.grid .card{margin:0;min-width:0}
+svg{display:block;max-width:100%;height:auto}svg text{fill:var(--ink);font-family:var(--f)}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13.5px;font-variant-numeric:tabular-nums}
+td,th{border-bottom:1px solid var(--line);padding:7px 8px 7px 0;text-align:left;vertical-align:top}
+ol.flow{list-style:none;padding:0;counter-reset:s}ol.flow li{counter-increment:s}ol.flow li::before{content:counter(s);font:500 13px var(--m);color:var(--accent)}
+.bar{display:grid;grid-template-columns:104px 1fr 46px;gap:8px;align-items:center;font-size:13px;margin:5px 0}.bar i{display:block;height:12px;border-radius:3px;background:var(--accent)}.bar span:last-child{text-align:right;font-family:var(--m)}
+.bar.f i{background:repeating-linear-gradient(45deg,var(--copper) 0 4px,transparent 4px 7px)}
+.pin{cursor:pointer}.pin circle{fill:var(--copper);stroke:var(--card);stroke-width:2.5}.pin.on circle{fill:var(--accent)}
+.road{display:flex;gap:8px;overflow-x:auto}.road div{flex:0 0 auto;min-width:92px;border-top:3px solid var(--teal);padding-top:4px}
+a{color:var(--accent)}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--card);border-top:1px solid var(--line);display:flex;padding:6px 56px calc(14px + env(safe-area-inset-bottom)) 4px}
+nav button{flex:1;min-width:0;border:0;background:none;padding:4px 0;font-size:12px;line-height:1.2;color:var(--mute)}
+nav button .ic{display:block;font:500 17px var(--m);margin-bottom:2px}
+nav button[aria-selected="true"]{color:var(--accent);background:var(--soft)}
+nav button .zh,nav button .en{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+nav .en{font-size:10.5px}[data-lang="en"] nav .en{font-size:12px}
+section[hidden],.ev[hidden],h3[hidden]{display:none}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+details.card summary{cursor:pointer;font-weight:700}details.card>:not(summary){margin-top:8px}
+.who{display:grid;grid-template-columns:86px 1fr;gap:8px;padding:5px 0;border-bottom:1px solid var(--line);font-size:14px}
+.map text{font-size:13px;paint-order:stroke;stroke:var(--card);stroke-width:3px}
+.map{width:100%;max-height:70vh}
+.sub{position:static}
+[data-lang="zh"] .enT,[data-lang="en"] .zhT{display:none}[data-lang="both"] .enT{display:none}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1><span class="zh">台湾全史</span><span class="en">History of Taiwan</span></h1>
+<div class="seg" role="group" aria-label="Language"><button data-l="zh">中</button><button data-l="both">中+EN</button><button data-l="en">EN</button></div>
+<button id="mode" aria-label="深浅色">◐</button>
+</div></header>
+<main class="wrap">
+<section id="history"></section><section id="people" hidden></section><section id="stories" hidden></section><section id="maps" hidden></section><section id="today" hidden></section>
+</main>
+<nav role="tablist">
+<button role="tab" data-t="history" aria-selected="true"><span class="ic">⏱</span><span class="zh">历史</span><span class="en">History</span></button>
+<button role="tab" data-t="people" aria-selected="false"><span class="ic">◉</span><span class="zh">人物</span><span class="en">People</span></button>
+<button role="tab" data-t="stories" aria-selected="false"><span class="ic">✦</span><span class="zh">故事</span><span class="en">Stories</span></button>
+<button role="tab" data-t="maps" aria-selected="false"><span class="ic">⌖</span><span class="zh">地图</span><span class="en">Maps</span></button>
+<button role="tab" data-t="today" aria-selected="false"><span class="ic">▤</span><span class="zh">今日</span><span class="en">Today</span></button>
+</nav>
+<script>
+__GEO__
+__CONTENT__
+(function(){
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");
+const t=(z,e)=>`<span class="zh">${esc(z)}</span><span class="en">${esc(e)}</span>`;
+const ti=(z,e)=>`<span class="i"><span class="en">${esc(e)}</span><span class="zh">${esc(z)}</span></span>`;
+const h2=(z,e)=>`<h2>${ti(z,e)}</h2>`,h3=(z,e)=>`<h3>${ti(z,e)}</h3>`;
+const note=(z,e)=>`<div class="mute">${t(z,e)}</div>`;
+const card=(title,body)=>`<div class="card"><b>${title}</b>${body}</div>`;
+const chips=(id,list)=>`<div class="chips" id="${id}">`+list.map((c,i)=>`<button data-k="${c[0]}" aria-pressed="${!i}">${c[1]}</button>`).join("")+`</div>`;
+const press=(box,b)=>box.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+
+/* history */
+let h=chips("eras",[["all",ti("全部","All")]].concat(D.eras.map(e=>[e[0],ti(e[2][0],e[2][1])])))+
+`<input type="search" id="q" aria-label="搜索时间线" placeholder="搜索 Search：郑成功、二二八、TSMC…">`+note("铜色圆点是关键节点。早期年代为约数。","Copper dots mark turning points. Early dates are approximate.")+`<p id="none" class="mute" hidden>${ti("没有匹配的事件。","No event matches.")}</p>`+
+D.eras.map(e=>`<div class="eraBlock" data-e="${e[0]}"><h3 class="era">${ti(e[2][0],e[2][1])} <span class="tag">${e[1]}</span></h3><div class="tl">`+e[3].map(v=>`<div class="ev${v[3]?" key":""}"><div class="yr">${v[0]}</div><b>${t(v[1][0],v[1][1])}</b><p>${t(v[2][0],v[2][1])}</p></div>`).join("")+`</div></div>`).join("");
+$("history").innerHTML=h;
+let era="all";
+function filter(){const q=$("q").value.trim().toLowerCase();let n=0;
+document.querySelectorAll(".eraBlock").forEach(b=>{let k=0;b.querySelectorAll(".ev").forEach(ev=>{const show=!q||ev.textContent.toLowerCase().includes(q);ev.hidden=!show;if(show)k++});const on=(era==="all"||b.dataset.e===era)&&k>0;b.style.display=on?"":"none";if(on)n+=k});$("none").hidden=n>0}
+$("q").addEventListener("input",filter);
+$("eras").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;era=b.dataset.k;press($("eras"),b);filter()});
+
+/* people */
+const tree=x=>`<li><div class="node"><b>${x[0]}</b> <span>${x[1]}</span></div>${x[2]&&x[2].length?`<ul class="tree">${x[2].map(tree).join("")}</ul>`:""}</li>`;
+$("people").innerHTML=h2("关系图","Who came from whom")+note("家族图表示血缘；政党与产业图表示传承，不代表持股或从属。","Family charts show descent; party and industry charts show lineage, not ownership.")+
+D.trees.map((g,i)=>`<details class="card"${i?"":" open"}><summary>${ti(g[0],g[1])}</summary><ul class="tree">${g[2].map(tree).join("")}</ul></details>`).join("")+
+h2("历任主政者","Rulers and leaders")+D.ruler.map(g=>`<details class="card"><summary>${ti(g[0],g[1])}</summary>`+g[2].map(r=>`<div class="who"><span class="yr">${r[0]}</span><span>${r[1]}</span></div>`).join("")+`</details>`).join("")+
+h2("重要人物","People")+D.people.map(p=>`<div class="card"><b>${t(p[0],p[1])}</b><span class="tag">${p[2]}</span><p>${t(p[3][0],p[3][1])}</p></div>`).join("");
+
+/* stories */
+$("stories").innerHTML=h2("故事","Stories")+note("点开阅读。传说和说法会注明。","Tap to read. Legends are marked as such.")+D.stories.map(s=>`<details class="card"><summary>${ti(s[0],s[1])}</summary><p>${t(s[2],s[3])}</p></details>`).join("");
+
+/* maps */
+const PX=l=>(l-119.2)*130*.92,PY=a=>(25.45-a)*130,RX=l=>(l-116.5)*50*.92,RY=a=>(27.5-a)*50;
+const pin=(p,i,x,y)=>{const below=x<70,left=!below&&x<180,o=p[6]||(below?[0,22,"middle"]:left?[-11,4,"end"]:[11,4,"start"]);return `<g class="pin" data-i="${i}"><circle cx="${x}" cy="${y}" r="7"></circle><text x="${x+o[0]}" y="${y+o[1]}" text-anchor="${o[2]}"><tspan class="zhT">${p[0]}</tspan><tspan class="enT">${p[1]}</tspan></text></g>`};
+$("maps").innerHTML=h2("台湾地图","Maps of Taiwan")+note("切换时期，点圆点查看说明。位置为示意。","Switch period and tap a dot. Positions are approximate.")+chips("mk",D.maps.map((m,i)=>[i,ti(m[0],m[1])]))+`<div class="card" id="twmap"></div><div class="card" id="twinfo" aria-live="polite"></div>`+
+h2("台海与周边","The strait and neighbours")+`<div class="card"><svg class="map" viewBox="-10 0 390 405" role="img" aria-label="台海周边地图"><path d="${GEO.reg}" fill="var(--soft)" stroke="var(--mute)" stroke-width=".6"/><path d="M${RX(122)} ${RY(27)}L${RX(118)} ${RY(23)}" stroke="var(--copper)" stroke-width="2" stroke-dasharray="6 5" fill="none"/>${D.region.map((p,i)=>pin(p,i,RX(p[2]),RY(p[3]))).join("")}</svg>`+note("虚线：所谓“海峡中线”，非条约界线，北京不承认。","Dashed: the 'median line', not a treaty boundary and not recognised by Beijing.")+`</div><div class="card" id="rginfo" aria-live="polite"></div>`;
+let cur=0;
+function info(id,p){$(id).innerHTML=`<b>${t(p[0],p[1])}</b><p>${t(p[4],p[5])}</p>`}
+function draw(k){cur=k;const pts=D.maps[k][2];$("twmap").innerHTML=`<svg class="map" viewBox="-30 -5 440 500" role="img" aria-label="台湾地图"><path d="${GEO.tw}" fill="var(--soft)" stroke="var(--accent)" stroke-width="1.2"/>${pts.map((p,i)=>pin(p,i,PX(p[2]),PY(p[3]))).join("")}</svg>`;info("twinfo",pts[0])}
+draw(0);info("rginfo",D.region[1]);
+$("maps").addEventListener("click",e=>{const c=e.target.closest("#mk button");if(c){press($("mk"),c);draw(+c.dataset.k);return}const g=e.target.closest(".pin");if(g)g.closest("#twmap")?info("twinfo",D.maps[cur][2][g.dataset.i]):info("rginfo",D.region[g.dataset.i])});
+
+/* today */
+const max=Math.max(...D.gdp.map(g=>g[1]));
+const S={};
+S.strait=h2("各方立场","Positions")+note("台湾地位存在根本分歧。以下并列各方说法，本页不作评判。","Taiwan's status is fundamentally disputed. Positions are listed side by side; this page takes no side.")+D.pos.map(p=>card(t(p[0],p[1]),`<p>${t(p[2],p[3])}</p>`)).join("")+
+h2("法律与历史争议","Legal disputes")+D.legal.map(p=>card(t(p[0],p[1]),`<p>${t(p[2],p[3])}</p>`)).join("")+
+h2("国际处境","Diplomacy and security")+card(ti("正式邦交国：12个","12 formal allies"),`<p>${D.allies}</p>`+note("2026年5月名单。与许多国家另有非官方往来。","List as of May 2026. Unofficial ties are far wider."))+
+card(ti("军事与军售","Military and arms"),`<p>${t("近年解放军军机、军舰活动频繁，多次环台演习。美国军售持续引起北京抗议；140亿美元一案到2026年12月仍待决定。","PLA aircraft, ships and drills around Taiwan are frequent. US arms sales draw Beijing's protests; a US$14bn package was still undecided in December 2026.")}</p>`);
+S.econ=h2("人均GDP（美元）","GDP per person (US$)")+note("2025年起为主计总处数据与预测（2026年11月）；更早为约数，凭已有知识。","2025 onward from Taiwan's statistics office (Nov 2026); earlier values are approximate background knowledge.")+D.gdp.map(g=>`<div class="bar${g[0]>="2026"?" f":""}"><span>${g[0]}</span><span><i style="width:${Math.max(1,g[1]/max*100)}%"></i></span><span>${g[2].replace(" 预测","")}</span></div>`).join("")+
+card(ti("2026年经济","2026 economy"),`<p>${t("预测实质增长13.28%（1978年以来最高），2027年6.51%；商品出口预测约9386亿美元。AI需求是主因。","Forecast real growth 13.28%, the highest since 1978, and 6.51% in 2027; goods exports about US$939bn, driven by AI demand.")}</p>`)+
+h2("半导体","Semiconductors")+card(ti("台积电","TSMC"),`<p>${t("2026年第三季占前十大晶圆代工营收74%（TrendForce）。美国亚利桑那投资计划累计2650亿美元（2026年7月宣布），另在日本熊本、德国德累斯顿设厂。","74% of top-ten foundry revenue in Q3 2026 (TrendForce). Arizona plans total US$265bn (July 2026), with fabs also in Kumamoto and Dresden.")}</p>`)+
+card(ti("“硅盾”之争","The 'silicon shield' debate"),`<p>${t("有人认为芯片地位让各方不敢轻启战端；也有人认为它反而增加争夺风险，且产能外移会削弱这层保护。","Some argue chips deter conflict; others say they raise the stakes, or that moving fabs abroad weakens the shield.")}</p>`)+
+card(ti("能源","Energy"),`<p>${t("最后一座运转中的核电机组2025年5月停机。2026年11月公投通过废除“非核家园”政策。","The last operating reactor shut in May 2025. A November 2026 referendum dropped the 'nuclear-free homeland' policy.")}</p>`)+
+h2("产业演变","How the economy changed")+D.stages.map(s=>card(t(s[0],s[1]),`<p>${t(s[2],s[3])}</p>`)).join("");
+S.soc=h2("人口","Population")+card(ti("2026年11月底：2319.8万人","23,197,511 in November 2026"),`<p>${t("连续35个月减少。2026年1–11月出生85,404人、死亡182,879人；65岁以上占20.88%，已属超高龄社会。","Down for 35 months running. January to November: 85,404 births and 182,879 deaths. 20.88% are 65 or older.")}</p>`)+
+h2("族群与语言","Peoples and languages")+card(ti("多元组成（比例为约数）","A mixed society (approximate shares)"),`<p>${t("闽南（约七成）、客家（约一成半）、战后外省族群、原住民族（约2.5%，官方认定16族，另有平埔族群依新法认定）、新住民及其子女。通行国语（华语），另有台语、客语、多种原住民语言。","Hoklo (about 70%), Hakka (about 15%), post-war mainlanders, Indigenous peoples (about 2.5%; 16 recognised peoples plus Plains groups under a new law) and newer immigrants. Mandarin, Taiwanese, Hakka and Indigenous languages.")}</p>`)+
+card(ti("信仰","Religion"),`<p>${t("佛教、道教与民间信仰交融，妈祖绕境是年度盛事；另有基督宗教等。","Buddhism, Daoism and folk religion blend; the Mazu pilgrimage is a yearly highlight.")}</p>`)+
+card(ti("社会制度","Institutions"),`<p>${t("全民健保（1995）、九年义务教育（1968，2014年起推十二年国教）、定期直选与活跃的公民社会；同婚2019年合法化。","National health insurance, universal schooling, regular direct elections, an active civil society and same-sex marriage since 2019.")}</p>`);
+S.check=h2("核查说明","What was checked")+card(ti("2026年12月27日上网核查","Checked on the web, 27 December 2026"),`<p>${t("2026年选举与公投、经济预测、人口、代工市占、台积电投资、军购、郑习会、特习会、G20说法、邦交名单、平埔身分法。多为媒体报道或其摘要，并非全部原始公告。","2026 elections, forecasts, population, foundry share, TSMC investment, arms budget, leader meetings, allies and the Plains identity law, mostly from news reports.")}</p>`)+
+card(ti("未逐条核实","Not checked line by line"),`<p>${t("2025年以前的历史年份、人物、故事、家族关系、早年GDP、族群比例、地图位置，以及第301条关税、核电停机日期等，来自一般知识。","History before 2025, people, stories, family links, older GDP, ethnic shares, map positions and some details rest on background knowledge.")}</p>`)+
+card(ti("有争议处","Disputed"),`<p>${t("台湾法律地位、“九二共识”、二二八死亡人数、1945年用词、日治评价、雾社等历史记忆、史前人群迁徙模型、G20对话内容。","Legal status, the 1992 Consensus, 228 death toll, wording for 1945, views of Japanese rule, historical memory, prehistoric migration models and what was said at the G20.")}</p>`)+
+card(ti("来源","Sources"),D.sources.map(s=>`<p><a href="${s[1]}" target="_blank" rel="noopener">${esc(s[0])}</a></p>`).join(""));
+$("today").innerHTML=chips("tk",[["strait",ti("两岸与国际","Strait")],["econ",ti("经济","Economy")],["soc",ti("社会","Society")],["check",ti("核查","Sources")]])+`<div id="tbody"></div>`;
+const sub=k=>$("tbody").innerHTML=S[k];sub("strait");
+$("tk").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;press($("tk"),b);sub(b.dataset.k)});
+
+/* shell */
+const root=document.documentElement,store={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
+function lang(l){root.dataset.lang=l;document.querySelectorAll("[data-l]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));store.set("tw-lang",l);setTimeout(()=>dispatchEvent(new Event("resize")),0)}
+document.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>lang(b.dataset.l));lang(store.get("tw-lang")||"zh");
+function mode(m){root.dataset.mode=m;store.set("tw-mode",m)}
+$("mode").onclick=()=>mode(root.dataset.mode==="dark"?"light":"dark");mode(store.get("tw-mode")==="dark"?"dark":"light");
+function tab(n,scroll){document.querySelectorAll("main section").forEach(s=>s.hidden=s.id!==n);document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-selected",b.dataset.t===n));if(scroll)scrollTo({top:0,behavior:"instant"});store.set("tw-tab",n)}
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{tab(b.dataset.t,true);try{history.replaceState(null,"","#"+b.dataset.t)}catch(e){}});
+const start=(location.hash||"").slice(1)||store.get("tw-tab");if(start&&$(start)&&$(start).tagName==="SECTION")tab(start);
+
+/* keep the tab bar clear of floating toolbars */
+const nav=document.querySelector("nav");
+function fix(){nav.style.paddingBottom="";let lift=0;nav.querySelectorAll("button").forEach(l=>{const b=l.getBoundingClientRect();[[b.left+b.width/2,b.top+b.height/2],[b.left+6,b.top+6],[b.right-6,b.top+6]].forEach(pt=>{const el=document.elementFromPoint(pt[0],pt[1]);if(el&&!nav.contains(el)&&el!==document.body&&el!==root){const o=el.getBoundingClientRect();if(o.height<innerHeight*.5)lift=Math.max(lift,innerHeight-o.top+8)}})});lift=Math.min(lift,180);if(lift)nav.style.paddingBottom=`calc(${lift}px + env(safe-area-inset-bottom))`;document.body.style.paddingBottom=(nav.offsetHeight+16)+"px"}
+addEventListener("load",fix);addEventListener("resize",fix);[600,1500,3000,6000].forEach(x=>setTimeout(fix,x));
+})();
+</script>
+<!--SW-->
+</body>
+</html>
