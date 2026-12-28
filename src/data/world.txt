@@ -1,0 +1,61 @@
+# year|region_zh|region_en|zh|en|desc_zh|desc_en
+-30000|世界|World|现代人扩散到东亚与澳洲|Modern humans across East Asia|冰期中人类沿海岸迁徙。|People moved along ice-age coasts.
+-5000|中国|China|河姆渡稻作|Hemudu rice farming|长江下游的早期稻作聚落。|Early rice villages on the lower Yangtze.
+-3000|世界|World|两河与埃及进入文明时代|Cities in Mesopotamia and Egypt|文字与城市出现。|Writing and cities appear.
+-1046|中国|China|周朝建立|Zhou dynasty founded|分封制度确立。|A feudal order took shape.
+-221|中国|China|秦统一六国|Qin unifies China|第一个中央集权帝国。|The first centralised empire.
+-27|世界|World|罗马帝国开始|Roman Empire begins|奥古斯都时代。|The age of Augustus.
+220|中国|China|三国时代|Three Kingdoms|魏蜀吴鼎立。|Wei, Shu and Wu.
+618|中国|China|唐朝建立|Tang dynasty|东亚秩序的核心。|The centre of East Asia.
+960|中国|China|宋朝建立|Song dynasty|商业与海贸兴盛。|Commerce and sea trade flourished.
+1271|中国|China|元朝建立|Yuan dynasty|蒙古统治中国。|Mongol rule.
+1368|中国|China|明朝建立与海禁|Ming and the sea ban|限制民间出海。|Private sea trade was restricted.
+1405|中国|China|郑和下西洋|Zheng He's voyages|大型船队远航印度洋。|Fleets sailed to the Indian Ocean.
+1492|世界|World|哥伦布抵达美洲|Columbus reaches America|大航海时代。|The age of exploration.
+1557|中国|China|葡萄牙人定居澳门|Portuguese at Macau|欧洲人在华贸易据点。|A European base in China.
+1602|世界|World|荷兰东印度公司成立|Dutch East India Company|跨国特许公司。|A chartered trading giant.
+1603|日本|Japan|德川幕府开始|Tokugawa shogunate|之后走向锁国。|It later closed the country.
+1644|中国|China|清军入关|Qing enter Beijing|明清交替。|Ming gave way to Qing.
+1661|中国|China|康熙即位与迁界令|Kangxi and the coastal evacuation|沿海居民内迁以困郑氏。|Coastal people were moved inland to starve the Zhengs.
+1689|世界|World|英国权利法案|English Bill of Rights|君主权力受限。|The crown was limited.
+1776|世界|World|美国独立|American independence|共和制的实验。|A republican experiment.
+1789|世界|World|法国大革命|French Revolution|改变欧洲政治。|It reshaped European politics.
+1796|中国|China|白莲教起事|White Lotus rebellion|清朝由盛转衰。|A sign of Qing decline.
+1840|中国|China|鸦片战争|First Opium War|中国开始被迫开放。|China was forced open.
+1851|中国|China|太平天国|Taiping Rebellion|死亡数千万。|Tens of millions died.
+1853|日本|Japan|黑船来航|Perry arrives|日本开国。|Japan opened.
+1861|世界|World|美国南北战争|American Civil War|棉花与樟脑需求受影响。|It shook world commodity markets.
+1868|日本|Japan|明治维新|Meiji Restoration|近代化与扩张。|Modernisation and expansion.
+1879|日本|Japan|日本吞并琉球|Japan annexes Ryukyu|东亚朝贡体系瓦解。|The tributary order was breaking.
+1884|中国|China|中法战争|Sino-French War|越南宗主权之争。|A fight over Vietnam.
+1894|中国|China|甲午战争|Sino-Japanese War|清朝战败。|The Qing lost.
+1904|世界|World|日俄战争|Russo-Japanese War|日本成为强权。|Japan became a great power.
+1911|中国|China|辛亥革命|1911 Revolution|次年中华民国成立。|The Republic followed in 1912.
+1914|世界|World|第一次世界大战|First World War|殖民秩序动摇。|Empires were shaken.
+1918|世界|World|民族自决思潮|Self-determination|威尔逊主张鼓舞殖民地青年。|Wilson's idea stirred colonial students.
+1919|中国|China|五四运动|May Fourth Movement|思想启蒙与民族主义。|New culture and nationalism.
+1921|中国|China|中国共产党成立|CCP founded|在上海召开一大。|First congress in Shanghai.
+1929|世界|World|经济大萧条|Great Depression|殖民地农产价格下跌。|Commodity prices collapsed.
+1931|中国|China|九一八事变|Mukden Incident|日本占领东北。|Japan seized Manchuria.
+1937|中国|China|全面抗日战争|Full-scale war with Japan|直到1945年。|It lasted until 1945.
+1941|世界|World|太平洋战争爆发|Pacific War|台湾成为南进基地。|Taiwan became a staging base.
+1945|世界|World|二战结束与联合国成立|War ends; UN founded|中华民国是创始会员。|The ROC was a founding member.
+1949|中国|China|中华人民共和国成立|PRC founded|两岸分治开始。|The two sides separated.
+1950|世界|World|韩战|Korean War|冷战热点。|A hot front of the Cold War.
+1958|中国|China|大跃进与大饥荒|Great Leap Forward|饥荒死亡数千万。|Famine killed tens of millions.
+1964|中国|China|中国首次核试|China's first atomic test|两岸军力对比改变。|It changed the balance.
+1966|中国|China|文化大革命|Cultural Revolution|台湾发起“中华文化复兴运动”回应。|Taipei answered with a cultural renaissance drive.
+1969|世界|World|人类登月|Moon landing|台湾电视转播万人收看。|Widely watched in Taiwan.
+1973|世界|World|石油危机|Oil crisis|台湾推十大建设应对。|Taiwan answered with big projects.
+1978|中国|China|改革开放|Reform and opening|日后台商大举西进。|Taiwanese firms later moved in.
+1985|世界|World|广场协议|Plaza Accord|新台币大幅升值。|The NT dollar surged.
+1989|中国|China|六四事件|Tiananmen crackdown|台湾舆论强烈反应。|Taiwan reacted strongly.
+1991|世界|World|苏联解体|Soviet collapse|冷战结束。|The Cold War ended.
+1997|中国|China|香港回归与亚洲金融风暴|Hong Kong handover; Asian crisis|台湾受冲击较轻。|Taiwan was relatively spared.
+2001|中国|China|中国加入WTO|China joins the WTO|两岸经贸深化。|Cross-strait trade deepened.
+2008|世界|World|全球金融危机|Global financial crisis|出口重挫。|Exports fell sharply.
+2012|中国|China|习近平任中共总书记|Xi Jinping takes office|对台政策趋强硬。|A firmer Taiwan policy followed.
+2018|世界|World|美中贸易战|US–China trade war|台商回流。|Some firms moved home.
+2020|世界|World|新冠大流行|COVID-19 pandemic|供应链重组。|Supply chains shifted.
+2022|世界|World|俄乌战争与ChatGPT|Ukraine war and ChatGPT|台海风险受关注；AI热潮开始。|Strait risk drew attention and the AI boom began.
+2025|世界|World|美国关税政策大变动|US tariff shock|台湾与美方展开谈判。|Taipei negotiated with Washington.

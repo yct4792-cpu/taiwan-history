@@ -1,0 +1,9 @@
+# year|turnout%|name_zh:name_en:pct:party;...
+1996||李登辉:Lee Teng-hui:54.0:K;彭明敏:Peng Ming-min:21.1:D;林洋港:Lin Yang-kang:14.9:I;陈履安:Chen Li-an:10.0:I
+2000||陈水扁:Chen Shui-bian:39.3:D;宋楚瑜:James Soong:36.8:I;连战:Lien Chan:23.1:K
+2004||陈水扁:Chen Shui-bian:50.1:D;连战:Lien Chan:49.9:K
+2008||马英九:Ma Ying-jeou:58.45:K;谢长廷:Frank Hsieh:41.55:D
+2012||马英九:Ma Ying-jeou:51.6:K;蔡英文:Tsai Ing-wen:45.6:D;宋楚瑜:James Soong:2.8:P
+2016||蔡英文:Tsai Ing-wen:56.1:D;朱立伦:Eric Chu:31.0:K;宋楚瑜:James Soong:12.8:P
+2020||蔡英文:Tsai Ing-wen:57.1:D;韩国瑜:Han Kuo-yu:38.6:K;宋楚瑜:James Soong:4.3:P
+2024||赖清德:Lai Ching-te:40.05:D;侯友宜:Hou Yu-ih:33.49:K;柯文哲:Ko Wen-je:26.46:T

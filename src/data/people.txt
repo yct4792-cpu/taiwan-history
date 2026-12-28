@@ -1,0 +1,127 @@
+# cat|zh|en|born|died|desc_zh|desc_en
+ind|大肚王甘仔辖|Kamachat Aslamie||1648|17世纪中部大肚王，与荷兰人周旋后订约。|A 17th-century chief of Middag who came to terms with the Dutch.
+ind|理加|Dika (Sinkan)|||新港社人，1627年随滨田弥兵卫赴日。|A Sinkan man taken to Japan in 1627.
+ind|潘敦仔|Pan Tun-tzu|1705|1771|岸里社首领，协助清廷并主导中部开垦。|An Anli leader who served the Qing and shaped central land opening.
+ind|卓杞笃|Tauketok||1873|斯卡罗大股头，与美国领事李仙得议约。|Paramount chief who made a pact with US consul Le Gendre.
+ind|莫那·鲁道|Mona Rudao|1880|1930|赛德克族领袖，领导雾社事件。|Seediq leader of the Wushe uprising.
+ind|花冈一郎|Hanaoka Ichiro|1908|1930|赛德克族警察，在雾社事件中处境两难而自尽。|A Seediq policeman caught between sides at Wushe.
+ind|高一生（吾雍·雅达乌猷贡纳）|Uyongu Yatauyungana|1908|1954|邹族知识分子、音乐家，白色恐怖中被处决。|Tsou leader and composer executed in the White Terror.
+ind|乐信·瓦旦（林瑞昌）|Losin Watan|1899|1954|泰雅族医师、省议员，白色恐怖遇害。|Atayal doctor and assemblyman executed in 1954.
+ind|高金素梅|Kao-Chin Su-mei|1965||泰雅族立委、前艺人。|Atayal legislator and former performer.
+ind|张惠妹|A-Mei|1972||卑南族歌手，华语流行天后。|Puyuma singer and a queen of Mandarin pop.
+early|颜思齐|Yan Siqi|1589|1625|海商首领，传说最早组织移民入垦。|A merchant-pirate credited in legend with early settlement.
+early|郑芝龙|Zheng Zhilong|1604|1661|海上霸主，郑成功之父。|Lord of the sea and Koxinga's father.
+early|陈第|Chen Di|1541|1617|明代学者，著《东番记》。|Ming scholar who wrote the 1603 account.
+early|沈有容|Shen Yourong|1557|1627|明将，剿海寇至东番。|Ming commander who pursued pirates to the island.
+col|甘治士|George Candidius|1597|1647|荷兰传教士，记录西拉雅社会。|Dutch missionary who recorded Siraya society.
+col|尤罗伯|Robertus Junius|1606|1655|传教士，推动学校与西拉雅文。|Missionary who ran schools in Siraya.
+col|何斌|He Bin|||通事，向郑成功献图与情报。|Interpreter who gave Koxinga maps and intelligence.
+col|郭怀一|Guo Huaiyi||1652|汉人反荷起事领袖。|Leader of the 1652 revolt.
+col|揆一|Frederick Coyett|1615|1687|末任荷兰长官。|The last Dutch governor.
+zheng|郑成功|Koxinga|1624|1662|明末抗清将领，取台建政。|Ming loyalist who took Taiwan.
+zheng|郑经|Zheng Jing|1642|1681|明郑第二代统治者。|Second Zheng ruler.
+zheng|陈永华|Chen Yonghua|1634|1680|谋臣，建孔庙、行屯垦。|Adviser who built schools and farms.
+zheng|刘国轩|Liu Guoxuan|1629|1693|明郑主将，澎湖之战后降清。|Chief general who surrendered after Penghu.
+zheng|宁靖王朱术桂|Zhu Shugui|1617|1683|明宗室，清军至时殉国。|A Ming prince who took his life in 1683.
+qing|施琅|Shi Lang|1621|1696|清军水师提督，攻台并主张保台。|Admiral who conquered the island and argued to keep it.
+qing|王世杰|Wang Shijie|1661|1721|开垦竹堑（新竹）。|Pioneer of Hsinchu.
+qing|施世榜|Shi Shibang|1671|1743|开凿八堡圳。|Builder of the Babao canal.
+qing|陈赖章|Chen Lai-chang|||垦号名称，代表开发台北盆地的合伙。|A partnership name for the Taipei basin venture.
+qing|吴沙|Wu Sha|1731|1798|率众入垦噶玛兰。|Led settlers into Yilan.
+qing|吴凤|Wu Feng|1699|1769|通事；“舍身取义”传说受原住民批评为虚构。|Interpreter; the sacrifice legend is rejected as fiction by Indigenous critics.
+qing|朱一贵|Zhu Yigui|1690|1722|1721年起事领袖。|Leader of the 1721 revolt.
+qing|林爽文|Lin Shuangwen|1756|1788|1786年起事领袖。|Leader of the 1786 revolt.
+qing|郭锡瑠|Kuo Hsi-liu|1705|1765|开凿瑠公圳。|Builder of the Liugong canal.
+qing|郑用锡|Cheng Yung-hsi|1788|1858|台湾籍进士，竹堑士绅。|A noted Taiwan-born scholar-official.
+qing|戴潮春|Dai Chaochun||1864|1862年起事领袖。|Leader of the 1862 revolt.
+qing|林占梅|Lin Chan-mei|1821|1868|竹堑士绅、诗人。|Hsinchu gentry and poet.
+qing|马偕|George L. Mackay|1844|1901|传教、医疗、教育先驱。|Pioneer of medicine and schooling.
+qing|马雅各|James L. Maxwell|1836|1921|南台湾最早的西医传教士。|First medical missionary in the south.
+qing|巴克礼|Thomas Barclay|1849|1935|创办台湾第一份报纸、推广白话字。|Founded the first newspaper and promoted romanised Taiwanese.
+qing|陶德|John Dodd|1839|1907|推广乌龙茶外销。|Launched Formosa oolong exports.
+qing|李春生|Li Chun-sheng|1838|1924|大稻埕茶商与思想家。|Tea merchant and thinker.
+qing|刘铭传|Liu Mingchuan|1836|1896|首任台湾巡抚。|First governor of Taiwan Province.
+qing|丘逢甲|Qiu Fengjia|1864|1912|诗人，参与台湾民主国。|Poet of the 1895 republic.
+qing|刘永福|Liu Yongfu|1837|1917|黑旗军将领，守台南抗日。|Black Flag general who defended Tainan.
+jp|后藤新平|Goto Shinpei|1857|1929|民政长官，调查与建设的主导者。|Civil administrator behind surveys and works.
+jp|新渡户稻造|Nitobe Inazo|1862|1933|改良糖业。|Reformed the sugar industry.
+jp|伊能嘉矩|Ino Kanori|1867|1925|原住民与台湾史研究者。|Scholar of Indigenous peoples and history.
+jp|矶永吉|Iso Eikichi|1886|1972|培育蓬莱米。|Bred ponlai rice.
+jp|八田与一|Hatta Yoichi|1886|1942|建嘉南大圳。|Engineer of the Chianan canals.
+jp|林献堂|Lin Hsien-tang|1881|1956|议会请愿运动领袖。|Leader of the parliament petitions.
+jp|蒋渭水|Chiang Wei-shui|1890|1931|文化协会与民众党发起人。|Doctor who co-founded the Cultural Association.
+jp|赖和|Lai Ho|1894|1943|医师作家，“台湾新文学之父”。|Doctor-writer, father of new Taiwanese literature.
+jp|蔡培火|Tsai Pei-huo|1889|1983|社会运动者、白话字推广。|Activist and romanisation advocate.
+jp|连横|Lien Heng|1878|1936|著《台湾通史》。|Wrote the General History of Taiwan.
+jp|谢雪红|Hsieh Hsueh-hung|1901|1970|台湾共产党创党人之一。|A founder of the Taiwanese Communist Party.
+jp|杜聪明|Tu Tsung-ming|1893|1986|台湾首位医学博士。|First Taiwanese doctor of medical science.
+jp|黄土水|Huang Tu-shui|1895|1930|雕塑家。|Sculptor.
+jp|陈澄波|Chen Cheng-po|1895|1947|画家，二二八遇难。|Painter killed in 1947.
+jp|杨逵|Yang Kuei|1906|1985|作家与社运者。|Writer and activist.
+jp|吕赫若|Lu Ho-jo|1914|1951|小说家、声乐家。|Novelist and singer.
+jp|邓雨贤|Teng Yu-hsien|1906|1944|《望春风》作曲者。|Composer of 'Longing for the Spring Breeze'.
+jp|郭柏川|Kuo Po-chuan|1901|1974|画家。|Painter.
+post|陈仪|Chen Yi|1883|1950|首任台湾省行政长官。|First provincial administrator.
+post|王添灯|Wang Tien-teng|1901|1947|省参议员、报人，二二八遇害。|Assemblyman and publisher killed in 1947.
+post|林茂生|Lin Mo-sei|1887|1947|台大教授，二二八遇害。|Professor killed in 1947.
+post|汤德章|Tang Te-chang|1907|1947|台南律师，二二八遇害。|Tainan lawyer executed in 1947.
+cold|陈诚|Chen Cheng|1898|1965|土地改革主持者。|Architect of land reform.
+cold|吴国桢|K. C. Wu|1903|1984|省主席，后批评当局。|Governor who turned critic.
+cold|孙立人|Sun Li-jen|1900|1990|名将，1955年起长期软禁。|General held under house arrest from 1955.
+cold|尹仲容|Yin Chung-jung|1903|1963|经济政策主导者。|Guided economic policy.
+cold|雷震|Lei Chen|1897|1979|《自由中国》发行人，组党入狱。|Publisher jailed for organising a party.
+cold|殷海光|Yin Hai-kuang|1919|1969|自由主义学者。|Liberal philosopher.
+cold|胡适|Hu Shih|1891|1962|学者，中研院院长。|Scholar and president of Academia Sinica.
+cold|柯旗化|Ko Chi-hua|1929|2002|政治犯、英语教材作者。|Political prisoner and textbook author.
+cold|彭明敏|Peng Ming-min|1923|2022|发表自救宣言，流亡后1996年参选总统。|Manifesto author, exile and 1996 candidate.
+cold|吴浊流|Wu Cho-liu|1900|1976|作家，《亚细亚的孤儿》。|Author of 'Orphan of Asia'.
+miracle|蒋经国|Chiang Ching-kuo|1910|1988|行政院长、总统。|Premier and president.
+miracle|李国鼎|K. T. Li|1910|2001|经济与科技推手。|Architect of technology policy.
+miracle|孙运璿|Sun Yun-suan|1913|2006|行政院长。|Premier.
+miracle|黄信介|Huang Hsin-chieh|1928|1999|党外领袖。|Opposition leader.
+miracle|施明德|Shih Ming-teh|1941|2024|美丽岛事件要角。|Key figure of the Kaohsiung Incident.
+miracle|吕秀莲|Annette Lu|1944||党外女性运动者，后任副总统。|Feminist activist, later vice president.
+miracle|陈菊|Chen Chu|1950||党外人士，后任高雄市长、监察院长。|Activist, later Kaohsiung mayor and head of the Control Yuan.
+miracle|林义雄|Lin Yi-hsiung|1941||1980年家属遇害案（未破），反核与民主运动者。|His family was murdered in 1980 (unsolved); democracy and anti-nuclear activist.
+miracle|高俊明|C. M. Kao|1929|2019|长老教会总干事，因庇护党外入狱。|Church leader jailed for sheltering a fugitive.
+miracle|郑南榕|Cheng Nan-jung|1947|1989|争取言论自由。|Free speech campaigner.
+demo|李登辉|Lee Teng-hui|1923|2020|首位直选总统。|First directly elected president.
+demo|郝柏村|Hau Pei-tsun|1919|2020|参谋总长、行政院长。|Chief of general staff and premier.
+demo|辜振甫|Koo Chen-fu|1917|2005|海基会董事长，辜汪会谈。|Led the semi-official talks of 1993.
+demo|宋楚瑜|James Soong|1942||省长、亲民党主席。|Governor and party founder.
+demo|连战|Lien Chan|1936||副总统，2005年访陆。|Vice president who visited Beijing in 2005.
+demo|陈水扁|Chen Shui-bian|1950||总统。|President.
+demo|马英九|Ma Ying-jeou|1950||总统。|President.
+demo|王金平|Wang Jin-pyng|1941||长期任立法院长。|Long-serving speaker.
+now|蔡英文|Tsai Ing-wen|1956||总统。|President.
+now|赖清德|Lai Ching-te|1959||现任总统。|Current president.
+now|萧美琴|Hsiao Bi-khim|1971||副总统，曾任驻美代表。|Vice president, former envoy to the US.
+now|韩国瑜|Han Kuo-yu|1957||立法院长。|Speaker of the legislature.
+now|柯文哲|Ko Wen-je|1959||台湾民众党创办人，后卷入司法案件。|TPP founder, later embroiled in court cases.
+now|郑丽文|Cheng Li-wun|1969||2025年当选国民党主席。|KMT chair from 2025.
+now|唐凤|Audrey Tang|1981||首任数位发展部长。|First minister of digital affairs.
+biz|张忠谋|Morris Chang|1931||台积电创办人。|Founder of TSMC.
+biz|王永庆|Wang Yung-ching|1917|2008|台塑集团创办人。|Founder of Formosa Plastics.
+biz|施振荣|Stan Shih|1944||宏碁创办人。|Founder of Acer.
+biz|郭台铭|Terry Gou|1950||鸿海（富士康）创办人。|Founder of Foxconn.
+biz|曹兴诚|Robert Tsao|1947||联电前董事长。|Former chair of UMC.
+biz|黄仁勋|Jensen Huang|1963||台南出生，英伟达共同创办人。|Born in Tainan, co-founder of Nvidia.
+biz|苏姿丰|Lisa Su|1969||台南出生，超微执行长。|Born in Tainan, chief of AMD.
+sci|李远哲|Yuan T. Lee|1936||1986年诺贝尔化学奖。|Nobel Prize in Chemistry, 1986.
+sci|证严法师|Cheng Yen|1937||慈济创办人。|Founder of Tzu Chi.
+sci|星云大师|Hsing Yun|1927|2023|佛光山创办人。|Founder of Fo Guang Shan.
+cul|邓丽君|Teresa Teng|1953|1995|华语流行歌后。|The great voice of Chinese pop.
+cul|三毛|San Mao|1943|1991|作家。|Writer.
+cul|余光中|Yu Kwang-chung|1928|2017|诗人，《乡愁》。|Poet of 'Nostalgia'.
+cul|白先勇|Pai Hsien-yung|1937||作家，《台北人》。|Author of 'Taipei People'.
+cul|林怀民|Lin Hwai-min|1947||云门舞集创办人。|Founder of Cloud Gate Dance Theatre.
+cul|侯孝贤|Hou Hsiao-hsien|1947||导演，《悲情城市》。|Director of 'A City of Sadness'.
+cul|杨德昌|Edward Yang|1947|2007|导演，《一一》。|Director of 'Yi Yi'.
+cul|李安|Ang Lee|1954||两度奥斯卡最佳导演。|Two-time Oscar-winning director.
+cul|罗大佑|Lo Ta-yu|1954||音乐人。|Songwriter.
+cul|周杰伦|Jay Chou|1979||歌手、创作人。|Singer-songwriter.
+cul|朱铭|Ju Ming|1938|2023|雕塑家。|Sculptor.
+sport|杨传广|C. K. Yang|1933|2007|1960年奥运十项全能银牌。|Decathlon silver at the 1960 Olympics.
+sport|纪政|Chi Cheng|1944||1968年奥运铜牌，短跑名将。|Sprinter, Olympic bronze in 1968.
+sport|王建民|Wang Chien-ming|1980||美国职棒投手。|Major League pitcher.
+sport|戴资颖|Tai Tzu-ying|1994||羽毛球世界第一。|Badminton world number one.

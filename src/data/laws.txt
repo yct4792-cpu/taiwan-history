@@ -1,0 +1,63 @@
+# type(c=constitution,l=law/policy,t=treaty/diplomatic,j=court ruling)|year|zh|en|desc_zh|desc_en|flag
+c|1947|《中华民国宪法》施行|Constitution of the Republic of China|1946年在南京制定，1947年12月25日施行，为现行宪法基础。|Drafted in Nanjing in 1946, in force from 25 December 1947; still the base text.|c
+c|1948|《动员戡乱时期临时条款》|Temporary Provisions|冻结宪法部分条文、扩大总统权力，1991年废止。|It suspended parts of the constitution and widened presidential power until 1991.|
+c|1991|第一次增修条文|First additional articles|终止动员戡乱，资深民代退职。|Ended emergency rule and retired old legislators.|
+c|1992|第二次增修|Second amendment|省市长民选、监察院改制。|Elected governors and mayors; reshaped the Control Yuan.|
+c|1994|第三次增修|Third amendment|总统改由公民直选。|Direct election of the president.|
+c|1997|第四次增修|Fourth amendment|冻结省级选举，取消立院对阁揆的同意权。|Froze provincial elections and removed the legislature's consent for the premier.|
+c|1999|第五次增修|Fifth amendment|国大延任自肥，后被宪法法庭宣告无效。|The Assembly extended its own term; later voided by the court.|
+c|2000|第六次增修|Sixth amendment|国大虚级化。|The Assembly became ad hoc.|
+c|2005|第七次增修|Seventh amendment|废国民大会，立委减半、单一选区两票制；修宪需公投。|Abolished the Assembly, halved the legislature, adopted two-ballot districts and referendum for amendments.|
+l|1896|《六三法》|Law No. 63|授权台湾总督发布律令。|Gave the governor-general law-making power.|
+l|1898|《匪徒刑罚令》|Bandit Punishment Ordinance|严刑镇压武装抵抗。|Harsh penalties for armed resistance.|
+l|1898|保甲条例|Hoko Ordinance|十户一甲、十甲一保连坐。|Households grouped with collective liability.|
+l|1900|《台湾度量衡条例》等现代化法规|Weights and measures rules|统一度量衡与货币，便利经济整合。|Unified measures and money.|
+l|1938|《国家总动员法》施行于台|National Mobilisation Law|战时统制经济与人力。|Wartime control of economy and labour.|
+l|1949|台湾省戒严令|Martial law decree|限制集会、结社、出版，军法审判平民。|Curbed assembly, parties and press; civilians faced courts martial.|
+l|1949|《惩治叛乱条例》|Punishment of Rebellion Statute|白色恐怖的主要法源，1991年废止。|A main legal basis of the White Terror, repealed in 1991.|
+l|1949|三七五减租|37.5% rent limit|佃租上限为主要作物收获量的37.5%。|Farm rent capped at 37.5 per cent of the main crop.|
+l|1950|《戡乱时期检肃匪谍条例》|Espionage Purge Statute|知匪不报可判刑。|Failing to report a suspect was a crime.|
+l|1953|《实施耕者有其田条例》|Land-to-the-Tiller Act|地主超额土地征收后放领给佃农。|Excess land was bought and sold to tenants.|
+l|1959|《奖励投资条例》(1960)|Statute for Encouragement of Investment|以税负优惠吸引投资。|Tax incentives for investment.|
+l|1968|九年国民教育实施条例|Nine-year education|义务教育延长至九年。|Compulsory schooling extended.|
+l|1984|《劳动基准法》|Labour Standards Act|劳动条件的基本法。|Basic law on working conditions.|
+l|1987|《国家安全法》解严配套|National Security Law|解严后接替部分管制。|It took over some controls after martial law.|
+l|1992|《两岸人民关系条例》|Cross-Strait Relations Act|规范两岸往来的基本法律。|The main law governing cross-strait dealings.|c
+l|1992|刑法第100条修正|Criminal Code art. 100 amended|不再以言论思想入罪为叛乱。|Speech and thought were no longer sedition.|
+l|1995|《二二八事件处理及赔偿条例》|228 Compensation Act|设基金会补偿受难者。|Created a foundation to compensate victims.|
+l|1995|《全民健康保险》开办|National Health Insurance|单一保险人制度。|Single-payer health cover.|
+l|1998|《戒严时期不当叛乱审判案件补偿条例》|White Terror compensation law|补偿政治受难者。|Compensation for political victims.|
+l|1999|《地方制度法》|Local Government Act|省虚级化后的地方自治基本法。|The basic law of local government.|
+l|2001|《原住民身份法》|Indigenous Status Act|规定原住民身份认定。|Rules for Indigenous status.|
+l|2002|《性别工作平等法》|Gender Equality in Employment Act|禁止性别歧视与职场性骚扰。|Bans sex discrimination and harassment at work.|
+l|2003|《公民投票法》|Referendum Act|2017年修法降低门槛。|Thresholds were lowered in 2017.|
+l|2005|《原住民族基本法》|Indigenous Peoples Basic Law|确认原住民族权利与自治方向。|Recognises rights and a path to autonomy.|
+l|2016|《不当党产处理条例》|Ill-gotten Party Assets Act|清查政党不当取得财产。|Investigates improperly acquired party property.|
+l|2017|《国家语言发展法》(2019)|National Languages Act|各固有族群语言列为国家语言。|Native languages became national languages.|
+l|2017|《促进转型正义条例》|Transitional Justice Act|开放档案、移除威权象征、平复司法不法。|Archives, symbols and redress.|
+l|2019|《司法院释字第748号解释施行法》|Same-sex marriage act|允许同性结婚登记。|Allowed same-sex couples to marry.|
+l|2019|《反渗透法》(2020)|Anti-Infiltration Act|规范境外势力资助政治活动。|Targets foreign-directed political funding.|c
+l|2023|《台湾气候变迁因应法》|Climate Change Response Act|订2050净零目标并开征碳费。|Net zero by 2050 and a carbon fee.|
+l|2025|《平埔原住民族群身分法》|Plains Indigenous Peoples Status Act|平埔族群依法可获认定。|Lets Plains peoples be recognised.|
+t|1895|《马关条约》|Treaty of Shimonoseki|清割让台湾、澎湖予日本。|The Qing ceded Taiwan and Penghu to Japan.|c
+t|1943|《开罗宣言》|Cairo Declaration|声明台湾应归还中华民国；效力性质有争议。|Said Taiwan should return to the ROC; its legal weight is disputed.|c
+t|1945|《波茨坦公告》|Potsdam Proclamation|重申开罗宣言条件。|Restated the Cairo terms.|c
+t|1951|《旧金山和约》|Treaty of San Francisco|日本放弃台澎，未定归属。|Japan renounced without naming a recipient.|c
+t|1952|《台北和约》|Treaty of Taipei|中日（中华民国）终战条约。|Peace treaty between the ROC and Japan.|c
+t|1954|《中美共同防御条约》|Mutual Defense Treaty|1980年终止。|Terminated in 1980.|c
+t|1971|联合国大会第2758号决议|UN Resolution 2758|中华人民共和国取得代表权。|The PRC took China's seat.|c
+t|1972|《上海公报》|Shanghai Communiqué|中美第一份联合公报。|First US–PRC communiqué.|c
+t|1979|《台湾关系法》|Taiwan Relations Act|美国国内法，规范对台关系与军售。|US law governing ties and arms sales.|c
+t|1982|《八一七公报》与六项保证|August 17 Communiqué and Six Assurances|美方对军售的承诺与对台保证。|Commitments on arms sales and assurances to Taipei.|c
+t|2010|《海峡两岸经济合作架构协议》|ECFA|两岸降税早收清单。|Early tariff cuts across the strait.|c
+t|2026|台美贸易与投资协议|US–Taiwan trade deal|对台关税降至15%与大额投资承诺。|Tariff cut and large investment pledges.|
+j|1954|释字第31号|Interpretation No. 31|第一届民代“继续行使职权”，国会长期不改选。|Let the first legislature sit on indefinitely.|
+j|1990|释字第261号|Interpretation No. 261|资深民代应于1991年底前退职。|Old legislators had to retire by the end of 1991.|
+j|1995|释字第384号|Interpretation No. 384|检肃流氓条例部分违宪，确立正当法律程序。|Established due process.|
+j|1998|释字第445号|Interpretation No. 445|集会游行法部分违宪。|Parts of the assembly law fell.|
+j|2000|释字第499号|Interpretation No. 499|第五次修宪无效。|Voided the 1999 amendment.|
+j|2017|释字第748号|Interpretation No. 748|民法未保障同性婚姻违宪。|Barring same-sex marriage was unconstitutional.|
+j|2020|释字第791号|Interpretation No. 791|通奸罪违宪。|The adultery offence was struck down.|
+j|2022|宪判字第13号（西拉雅案）|2022 Judgment 13|未列入原住民身份的平埔族群应获保障。|Plains peoples must be able to seek recognition.|
+j|2024|宪判字第8号（死刑案）|2024 Judgment 8|死刑合宪但须严格限缩程序。|Capital punishment upheld with strict limits.|
+j|2025|宪法诉讼法修正违宪判决|2025 ruling on the court procedure act|宪法法庭裁定2025年修法违宪，朝野见解对立。|The court struck down 2025 amendments; parties disagree.|

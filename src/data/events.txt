@@ -1,0 +1,244 @@
+# year|cat|zh|en|desc_zh|desc_en|flag(c = China relations)
+-30000|soc|最早的人类活动：长滨文化|Earliest traces: Changbin culture|台东八仙洞出土打制石器，年代为约数。|Flaked tools from the Baxian Caves; the date is approximate.|
+-4000|soc|大坌坑文化与农耕出现|Dapenkeng culture and farming|绳纹陶与种植出现，新石器时代开始。|Cord-marked pottery and cultivation open the Neolithic.|
+-3000|cul|南岛语族向外扩散（学说）|Austronesian expansion (model)|语言与考古证据指向台湾是重要起点。|Language and archaeology point to Taiwan as a key starting point.|
+-2000|cul|台湾玉远传菲律宾|Taiwan jade reaches the Philippines|丰田玉饰品见于南海周边多地。|Fengtian jade ornaments are found around the South China Sea.|
+200|eco|十三行文化炼铁|Iron smelting at Shisanhang|北部出现炼铁技术与对外贸易品。|Iron working and trade goods appear in the north.|
+230|dip|三国吴军赴“夷洲”|Wu expedition to 'Yizhou'|史载孙权派兵航海到夷洲；是否即台湾尚无定论。|Sun Quan sent a fleet; whether Yizhou was Taiwan is unsettled.|c
+610|dip|隋军征“流求”|Sui attack on 'Liuqiu'|《隋书》记载；流求指台湾还是琉球有争议。|Recorded in the Book of Sui; the location is disputed.|c
+1171|war|南宋于澎湖驻防|Song garrison on Penghu|汪大猷在澎湖造屋驻军以防海寇，为较早的官方记录。|Barracks were built on Penghu against raiders, an early official record.|c
+1281|pol|元设澎湖巡检司|Yuan post in Penghu|年份另有1360年代等说法，管辖及于澎湖。|Dates differ; administration reached Penghu only.|c
+1387|pol|明朝海禁、迁澎湖居民|Ming clears Penghu|明初撤澎湖居民内迁。|The early Ming moved residents back to the mainland.|c
+1567|eco|明开放月港，海商往来增加|Ming eases sea ban|漳州月港开放后，东番渔商往来渐多。|Trade and fishing visits to the island grew.|c
+1593|dip|丰臣秀吉招谕“高山国”|Hideyoshi's letter to 'Takasago'|要求朝贡的文书未能送达任何政权。|The demand for tribute found no government to receive it.|
+1603|cul|陈第《东番记》|Chen Di's 'Account of the Eastern Barbarians'|最早较详细描写西南原住民生活的文字之一。|One of the first detailed descriptions of southwestern peoples.|
+1609|war|日本有马晴信出兵探台|Japanese probe under Arima|与原住民冲突后撤回。|It clashed with islanders and left.|
+1622|war|荷兰占澎湖建城|Dutch fort on Penghu|明军出兵围攻，1624年议和后荷人退出澎湖。|The Ming besieged it; the Dutch left in 1624.|c
+1624|pol|荷兰进驻大员，建热兰遮城|Dutch land at Tayouan|台湾进入有外来政权统治的时代。|The first foreign administration on the island begins.|
+1626|war|西班牙占领鸡笼|Spanish seize Keelung|在社寮岛筑圣萨尔瓦多城。|Fort San Salvador was built on Heping Island.|
+1627|cul|首位新教传教士甘治士抵台|First Protestant missionary|甘治士在新港社传教并学习当地语言。|Candidius began work in Sinkan village.|
+1628|war|滨田弥兵卫事件|Hamada Yahei incident|日荷贸易纠纷中日本商人挟持荷兰长官。|A Japanese captain seized the Dutch governor in a trade dispute.|
+1628|war|西班牙进占淡水|Spanish occupy Tamsui|建圣多明哥城。|Fort Santo Domingo was built.|
+1635|war|麻豆之役|Mattau campaign|荷兰出兵麻豆等社，次年召开归顺会议。|The Dutch attacked Mattau; villages submitted at an assembly the next year.|
+1636|war|小琉球事件|Lamey Island massacre|荷军对小琉球居民的镇压与强制迁徙。|Dutch troops killed or removed the islanders.|
+1642|war|荷兰赶走西班牙人|Spanish expelled|北部并入荷兰势力范围。|The north came under Dutch control.|
+1650|cul|赤崁一带建立学校与教会网络|Mission schools spread|新港文书以罗马字书写西拉雅语。|Siraya was written in Latin letters (Sinkan manuscripts).|
+1652|war|郭怀一事件|Guo Huaiyi uprising|汉人农民反抗赋税，被荷军与原住民联合镇压。|Chinese farmers rose over taxes and were crushed.|
+1653|pol|荷兰筑普罗民遮城|Fort Provintia built|位于今台南赤崁楼一带。|It stood where Chikan Tower is today.|
+1661|war|郑成功登陆鹿耳门|Koxinga lands|率两万余人渡海，围攻热兰遮城。|Over 20,000 men crossed and besieged Zeelandia.|c
+1662|pol|荷兰投降，郑氏取台|Dutch surrender|2月签约，揆一离台。|Terms were signed in February and Coyett sailed.|c
+1662|pol|郑成功病逝，郑经继位|Koxinga dies; Zheng Jing succeeds|经历短暂内部争位。|A brief succession fight followed.|
+1664|pol|改东都为东宁|Renamed Tungning|天兴、万年二县升州。|The capital region was renamed and counties upgraded.|
+1666|cul|全台首学：台南孔庙落成|First Confucian temple|陈永华建议兴建，设学官教育。|Built at Chen Yonghua's urging with a school.|
+1670|eco|与英国东印度公司通商|Trade with the English East India Company|英商在台设立商馆。|The company opened a factory in Taiwan.|
+1674|war|郑经渡海参与三藩之乱|Zheng Jing joins the Three Feudatories war|一度占有闽粤沿海数府，1680年退回。|He took coastal prefectures, then withdrew in 1680.|c
+1681|pol|东宁之变|Succession coup|郑经死后监国郑克臧被害，郑克塽继位。|The regent was killed and Zheng Keshuang installed.|
+1683|war|澎湖海战，郑氏降清|Battle of Penghu; surrender|施琅率清军取胜。|Shi Lang's fleet won.|c
+1684|pol|设台湾府与台湾、凤山、诸罗三县|Taiwan Prefecture founded|隶福建省台厦道。|Part of Fujian province.|c
+1697|cul|郁永河《裨海纪游》|Yu Yonghe's travel diary|记录赴北投采硫途中见闻。|A journey north to collect sulphur.|
+1709|eco|陈赖章垦号开发台北|Settlers open the Taipei basin|大规模拓垦台北盆地的开端。|Large-scale farming of the basin began.|
+1719|eco|八堡圳完工|Babao canal|施世榜开凿，灌溉彰化平原。|Shi Shibang's canal watered the Changhua plain.|
+1721|war|朱一贵事件|Zhu Yigui uprising|义军一度占领府城。|Rebels briefly took the prefectural city.|
+1723|pol|增设彰化县与淡水厅|Changhua County and Tamsui added|行政区向北扩展。|Administration moved north.|c
+1731|war|大甲西社事件|Dajia West uprising|中部原住民抗役起事，大肚社群联盟瓦解。|Central villages revolted against forced labour and were crushed.|
+1738|soc|艋舺龙山寺创建|Longshan Temple, Monga|成为台北移民社会的信仰与公共中心。|It became a religious and civic hub.|
+1764|eco|瑠公圳灌溉台北盆地|Liugong canal|郭锡瑠父子先后经营。|Built by Kuo Hsi-liu and his son.|
+1786|war|林爽文事件|Lin Shuangwen uprising|天地会起事，福康安率军1788年平定。|A secret-society revolt, ended by Fuk'anggan in 1788.|c
+1787|pol|诸罗改名嘉义|Zhuluo renamed Chiayi|乾隆嘉许当地守城。|A reward for holding out during the revolt.|
+1796|eco|吴沙入垦噶玛兰|Wu Sha opens Kavalan|宜兰平原开发开始。|Settlement of the Yilan plain began.|
+1812|pol|设噶玛兰厅|Kavalan made a district|今宜兰纳入行政。|Yilan joined the administration.|c
+1838|eco|曹公圳开凿|Caogong canal|凤山知县曹谨主持。|Led by magistrate Cao Jin of Fengshan.|
+1841|war|鸦片战争波及台湾|Opium War reaches Taiwan|英舰在鸡笼外海遇挫，后有俘虏被处决。|British ships were repulsed; captives were later executed.|
+1853|war|顶下郊拼|Monga feud|艋舺泉州人内部大械斗，败方迁往大稻埕。|The losers moved to Dadaocheng and built it up.|
+1858|dip|《天津条约》决定开港|Treaty of Tientsin opens ports|安平、淡水等陆续开放。|Anping, Tamsui and others opened.|c
+1862|war|戴潮春事件|Dai Chaochun uprising|清代最后一次大型民变之一，持续数年。|A years-long revolt in the central plain.|
+1865|cul|马雅各到府城行医传教|Maxwell's mission in Tainan|近代西医在台起步。|Modern medicine began to take root.|
+1867|dip|罗妹号事件|Rover incident|美船员遇害，李仙得与斯卡罗首领卓杞笃议约。|After US sailors were killed, Le Gendre reached a pact with Tauketok.|
+1868|war|樟脑纠纷与英军炮击安平|Camphor dispute; Anping shelled|条约口岸的利益冲突。|A clash over the camphor monopoly.|
+1871|dip|八瑶湾事件|Kuskus killings|琉球船民遇害，成为日本出兵借口。|The death of Ryukyu sailors gave Japan its pretext.|
+1872|cul|马偕抵淡水|Mackay arrives in Tamsui|建立医馆与学堂，1882年设理学堂大书院。|He founded clinics, a school and in 1882 Oxford College.|
+1874|war|牡丹社事件|Mudan incident|日军登陆恒春半岛，清日议约后撤军。|Japan landed in the far south, then withdrew under agreement.|c
+1875|pol|增设台北府、恒春县、卑南厅|Taipei Prefecture and new districts|沈葆桢推动开山抚番。|Part of Shen Baozhen's mountain policy.|c
+1878|war|加礼宛事件|Karewan war|清军镇压花莲撒奇莱雅与噶玛兰人。|Qing troops crushed Sakizaya and Kavalan people in Hualien.|
+1884|war|中法战争：鸡笼、淡水之战|Sino-French War in Taiwan|淡水守军击退法军登陆。|Defenders drove back a French landing at Tamsui.|c
+1885|pol|台湾建省|Taiwan becomes a province|刘铭传任首任巡抚。|Liu Mingchuan was first governor.|c
+1887|pol|增设台湾府（台中）与云林、苗栗等县|New prefecture and counties|建省后行政区大调整。|Administration was redrawn after provincehood.|c
+1891|eco|台北至基隆铁路通车|Taipei–Keelung railway|1893年延至新竹。|Extended to Hsinchu in 1893.|
+1894|war|甲午战争爆发|First Sino-Japanese War|主战场在朝鲜与辽东，结果决定台湾命运。|Fought in Korea and Manchuria, it decided Taiwan's fate.|c
+1895|dip|《马关条约》割让台湾、澎湖|Treaty of Shimonoseki|4月签订。|Signed in April.|c
+1895|war|台湾民主国成立与瓦解|Republic of Formosa rises and falls|5月宣布，10月台南陷落。|Declared in May; Tainan fell in October.|c
+1895|war|乙未战争|1895 war of resistance|义军在新竹、八卦山等地顽抗。|Militias fought hard at Hsinchu and Bagua Mountain.|
+1896|pol|《六三法》授权总督立法|Law No. 63|总督可发布具法律效力的律令。|The governor-general could issue laws.|
+1898|pol|儿玉—后藤体制开始|Kodama–Goto era|保甲、警察与土地调查推进。|Police, neighbourhood units and land survey.|
+1899|eco|台湾银行成立|Bank of Taiwan founded|发行货币、支持殖民经济。|It issued currency and financed the colony.|
+1900|eco|台湾制糖株式会社成立|Modern sugar company|糖业成为最大产业。|Sugar became the main industry.|
+1902|war|武装抗日大致被压制|Lowland resistance suppressed|以招降与诱杀结束多股武装。|Bands were ended by surrender deals and ambush.|
+1905|soc|第一次临时户口调查|First modern census|人口约304万。|About 3.04 million people.|
+1908|eco|纵贯铁路全线通车|North–south railway complete|基隆到高雄连通。|Keelung linked to Kaohsiung.|
+1910|war|佐久间“五年理蕃”战争开始|Five-year mountain campaign|以军警征服山地部落、收缴枪械。|Army and police subdued mountain peoples and seized guns.|
+1914|war|太鲁阁战役|Truku War|总督亲征，太鲁阁族被迫归顺。|The governor led the campaign that forced Truku submission.|
+1915|war|噍吧哖事件|Tapani incident|最后几次大规模汉人武装抗日之一。|One of the last big armed revolts by Han Taiwanese.|
+1919|cul|台湾教育令|Education ordinance|建立台人教育体系，1922年改为日台共学。|A school system for Taiwanese, merged in 1922.|
+1919|pol|首任文官总督田健治郎|First civilian governor|同年台湾电力株式会社成立。|The Taiwan Power Company was founded the same year.|
+1921|soc|台湾文化协会成立与议会请愿|Cultural Association founded|以启蒙和请愿争取权利。|It sought rights through education and petitions.|
+1923|soc|治警事件|Police Law arrests|请愿运动人士被大举拘捕。|Leaders of the petition movement were arrested.|
+1925|soc|二林事件|Erlin sugar farmers' clash|蔗农抗议糖价引发的农民运动高潮。|A turning point for the farmers' movement.|
+1927|soc|台湾民众党成立|Taiwanese People's Party|蒋渭水主导，台湾人第一个合法政党，1931年被解散。|Led by Chiang Wei-shui; banned in 1931.|
+1927|cul|首届台湾美术展览会|First Taiwan Art Exhibition|陈澄波、林玉山等一代画家崛起。|A generation of painters emerged.|
+1928|cul|台北帝国大学创立|Taihoku Imperial University|今台湾大学前身。|Forerunner of National Taiwan University.|
+1930|war|雾社事件|Wushe uprising|赛德克人起事，日方动用飞机、毒气争议等镇压。|Seediq rose; Japan answered with aircraft and, reportedly, gas.|
+1930|eco|嘉南大圳通水|Chianan canals open|乌山头水库与灌溉系统完工。|The Wusanto reservoir and canals were finished.|
+1934|eco|日月潭第一发电所完工|Sun Moon Lake power station|为工业化提供电力。|It powered industry.|
+1935|dis|新竹—台中大地震|1935 earthquake|逾3000人死亡。|More than 3,000 died.|
+1935|pol|首次地方选举|First local elections|半数官派，投票资格受限。|Half the seats appointed; limited suffrage.|
+1935|cul|始政四十周年台湾博览会|40th anniversary exposition|展示殖民建设成果。|A showcase of colonial development.|
+1937|soc|皇民化运动展开|Imperialisation campaign|推行日语、废汉文栏、整理寺庙。|Japanese language pushed, Chinese press pages ended, temples restricted.|
+1940|soc|推行改姓名|Name-change campaign|鼓励改日本式姓名。|Japanese-style names were encouraged.|
+1942|war|陆军特别志愿兵制度|Volunteer soldier system|高砂义勇队等赴南洋作战。|Indigenous volunteer units went to Southeast Asia.|
+1943|dip|《开罗宣言》发表|Cairo Declaration|中美英声明台湾应归还中华民国。|China, the US and Britain said Taiwan should go to the ROC.|c
+1945|war|台北大空袭|Taipei air raid|5月31日盟军轰炸，死伤惨重。|On 31 May Allied bombers caused heavy losses.|
+1945|pol|日本投降，中华民国接收|ROC takes over|10月25日受降。|Surrender ceremony on 25 October.|c
+1946|pol|成立省参议会|Provincial Consultative Assembly|台籍精英参政的管道。|A channel for local leaders.|
+1947|war|二二八事件|228 Incident|缉烟冲突引发全台反抗，军队镇压与清乡，死亡估计约1.8万至2.8万（数字有分歧）。|A cigarette-seizure clash led to revolt and military repression; one estimate is 18,000–28,000 dead.|
+1947|pol|改设台湾省政府|Provincial government replaces the administration|撤销行政长官公署，魏道明任主席。|Wei Tao-ming became governor.|
+1949|soc|四六事件|April 6 Incident|军警进入台大、师院逮捕学生。|Police raided campuses and arrested students.|
+1949|eco|三七五减租与发行新台币|Rent cuts and New Taiwan dollar|旧台币4万元换1元。|40,000 old dollars for one new.|
+1949|pol|实施戒严|Martial law declared|5月20日起，长达38年。|From 20 May, lasting 38 years.|
+1949|war|古宁头战役|Battle of Guningtou|金门守军击退解放军登陆。|Defenders on Kinmen beat back a PLA landing.|c
+1949|pol|中央政府迁台|Government moves to Taipei|约百万以上军民来台（估计不一）。|Over a million people came (estimates vary).|c
+1950|war|韩战爆发，美第七舰队进入海峡|US Seventh Fleet enters the strait|改变两岸军事形势。|It froze the military balance.|c
+1950|pol|蒋介石复行视事、首次县市长选举|Chiang resumes; local elections|地方自治开始。|Elected local government began.|
+1951|eco|美援开始大量投入|US aid flows|约每年1亿美元，至1965年。|About US$100m a year until 1965.|
+1951|dip|《旧金山和约》|San Francisco Treaty|日本放弃台澎权利，未指明归属。|Japan renounced Taiwan without naming a recipient.|c
+1952|dip|《台北和约》|Treaty of Taipei|中华民国与日本结束战争状态。|The ROC and Japan ended the state of war.|
+1953|eco|耕者有其田与第一期经济建设计划|Land to the tiller; first plan|地主土地征收放领。|Landlords' land was bought and resold to tenants.|
+1954|dip|《中美共同防御条约》|US–ROC Mutual Defense Treaty|12月签订。|Signed in December.|c
+1954|war|九三炮战|First strait crisis|金门遭炮击；次年一江山岛失守、大陈撤退。|Kinmen shelled; Yijiangshan lost and Tachen evacuated in 1955.|c
+1957|soc|五二四事件|May 24 riot|美军枪杀刘自然案引发群众冲击美国使馆。|A US soldier's acquittal for a killing led to a riot at the embassy.|
+1958|war|八二三炮战|1958 Kinmen crisis|金门遭数十万发炮弹轰击。|Hundreds of thousands of shells hit Kinmen.|c
+1959|dis|八七水灾|August 7 flood|中南部严重水患。|Severe floods in the centre and south.|
+1960|soc|《自由中国》雷震案与横贯公路通车|Lei Chen case; cross-island highway|筹组反对党受挫。|An attempt at an opposition party was crushed.|
+1964|soc|彭明敏《台湾人民自救运动宣言》|Peng Ming-min's manifesto|师生三人被捕。|Peng and two students were arrested.|
+1964|eco|石门水库启用|Shimen Reservoir opens|北部重要水源。|A key water source in the north.|
+1965|eco|美援停止|US aid ends|经济已能自立成长。|The economy could stand on its own.|
+1966|eco|高雄加工出口区启用|Kaohsiung export processing zone|出口导向工业化的标志。|A landmark of export-led industry.|
+1968|cul|实施九年义务教育|Nine-year schooling|初中免试入学。|Junior high became compulsory and exam-free.|
+1969|cul|少棒与出口热潮|Little League fever|金龙少棒队夺世界冠军。|A Taiwanese team won the world title.|
+1971|dip|退出联合国|Leaving the United Nations|联大2758号决议后中华民国退出。|The ROC left after Resolution 2758.|c
+1972|dip|日本与中华民国断交|Japan breaks ties|日本承认中华人民共和国。|Japan recognised the PRC.|c
+1972|dip|《上海公报》|Shanghai Communiqué|美国“认知”两岸中国人都认为只有一个中国。|The US 'acknowledged' the one-China position of Chinese on both sides.|c
+1973|eco|十大建设与工研院|Ten Major Projects and ITRI|高速公路、港口、钢铁、石化等。|Highway, ports, steel and petrochemicals.|
+1975|pol|蒋介石逝世，严家淦继任|Chiang Kai-shek dies|蒋经国掌握实权。|Chiang Ching-kuo held real power.|
+1976|eco|引进RCA集成电路技术|RCA chip technology transfer|台湾半导体的起点。|The start of Taiwan's chip industry.|
+1977|soc|中坜事件|Zhongli incident|选举舞弊疑云引发群众包围警局。|Alleged vote fraud sparked a riot.|
+1978|pol|蒋经国就任总统、中山高速公路通车|Chiang Ching-kuo president; freeway opens|南北高速公路全线启用。|The first freeway was completed.|
+1979|dip|美台断交与《台湾关系法》|US switches ties; Taiwan Relations Act|美国改承认北京，国会立法维系关系。|Washington recognised Beijing; Congress legislated continued ties.|c
+1979|soc|美丽岛事件|Kaohsiung Incident|人权日游行引发冲突，党外领袖受军法与司法审判。|A rights rally ended in violence and trials of opposition leaders.|
+1980|eco|新竹科学园区启用、联电成立|Hsinchu Science Park and UMC|科技产业聚落形成。|A technology cluster formed.|
+1982|soc|解除部分限制：台独与党外言论仍受压|Opposition press grows|党外杂志盛行，屡遭查禁。|Opposition magazines flourished and were often banned.|
+1984|pol|李登辉任副总统、江南案|Lee as vice president; Henry Liu murder|作家江南在美遇害，重创政府形象。|A writer's killing in the US damaged the government.|
+1985|eco|十信案|Tenth Credit scandal|大型金融弊案推动金融改革。|A large banking scandal forced reform.|
+1986|pol|民主进步党成立|DPP founded|9月28日组党，当局未取缔。|Founded on 28 September and not banned.|
+1987|pol|解除戒严、开放大陆探亲|Martial law ends; visits open|7月15日解严，11月开放探亲。|Lifted 15 July; visits from November.|c
+1987|eco|台积电成立|TSMC founded|首创专业晶圆代工模式。|It created the pure-play foundry.|
+1988|pol|解除报禁；蒋经国逝世，李登辉继任|Press freed; Lee succeeds|首位本省籍总统。|The first Taiwan-born president.|
+1989|soc|郑南榕自焚；首次开放组党后大选|Cheng Nan-jung's self-immolation|争取百分之百言论自由。|A stand for total free speech.|
+1990|soc|野百合学运与国是会议|Wild Lily movement|推动国会改选与宪改。|It pushed legislative and constitutional reform.|
+1991|pol|终止动员戡乱时期、第一次修宪|Emergency rule ends|资深民代全部退职。|Old legislators elected on the mainland retired.|
+1992|dip|两岸香港会谈|Hong Kong talks|日后对是否有“九二共识”各方解释不同。|Whether a '1992 Consensus' resulted is disputed.|c
+1992|pol|修正刑法100条、立委全面改选|Speech crimes narrowed; full legislative vote|白色恐怖的法律基础瓦解。|The legal basis of political repression fell away.|
+1993|dip|辜汪会谈|Koo–Wang talks|两岸授权团体首次高层会谈（新加坡）。|The first high-level talks, in Singapore.|c
+1994|pol|首次省市长直选|Direct election of governor and mayors|宋楚瑜、陈水扁、吴敦义当选。|Soong, Chen and Wu won.|
+1995|soc|全民健保开办；总统首次为二二八道歉|Health insurance; 228 apology|单一保险人制度。|A single-payer system.|
+1996|war|台海导弹危机|Third strait crisis|解放军军演，美国派两个航母战斗群。|PLA missile drills; two US carrier groups.|c
+1996|pol|首次总统直选|First direct presidential election|李登辉以54%当选。|Lee won with 54 per cent.|
+1996|soc|第一条捷运线通车|Taipei Metro opens|木栅线启用。|The Muzha line began service.|
+1998|pol|台湾省政府功能精简|Province streamlined|省级组织大幅缩减。|The provincial level was cut back.|
+1999|dis|九二一大地震|921 earthquake|规模7.3，逾2400人死亡。|Magnitude 7.3; over 2,400 dead.|
+1999|dip|“特殊国与国关系”言论|'State-to-state' remark|北京强烈反对。|Beijing protested strongly.|c
+2000|pol|首次政党轮替|First transfer of power|陈水扁以39.3%当选。|Chen Shui-bian won with 39.3 per cent.|
+2001|dip|金马“小三通”|Mini three links|金门、马祖与福建直接往来。|Direct links between the outlying islands and Fujian.|c
+2002|dip|加入世界贸易组织|WTO entry|以“台澎金马个别关税领域”名义。|As the 'Separate Customs Territory'.|
+2003|dis|SARS疫情|SARS outbreak|公共卫生体系改革的契机。|It reshaped public health.|
+2004|pol|三一九枪击与首次公投|Shooting and first referendum|陈水扁以极小差距连任。|Chen was re-elected by a tiny margin.|
+2004|cul|台北101启用|Taipei 101 opens|落成时为世界最高楼。|Then the world's tallest building.|
+2005|dip|《反分裂国家法》与连战访陆|Anti-Secession Law; Lien's visit|国共领导人1945年后首次会面。|The first KMT–CCP leaders' meeting since 1945.|c
+2006|soc|红衫军倒扁运动；雪山隧道通车|Red Shirt protests; Hsuehshan Tunnel|反贪腐大游行。|Mass rallies against corruption.|
+2007|eco|高铁通车|High-speed rail opens|西部走廊一日生活圈。|The west coast became a day trip.|
+2008|pol|第二次政党轮替|KMT returns|马英九以58.45%当选。|Ma Ying-jeou won with 58.45 per cent.|
+2008|dip|两岸直航与陆客来台|Direct flights and mainland tourists|大三通实现。|Full direct links began.|c
+2009|dis|莫拉克风灾（八八水灾）|Typhoon Morakot|小林村灭村，近700人死亡失踪。|Xiaolin village was buried; about 700 dead or missing.|
+2010|dip|签署ECFA|ECFA signed|两岸经济合作架构协议。|A framework trade agreement.|c
+2010|pol|五都改制|Five special municipalities|2014年桃园升格后为六都。|Six after Taoyuan joined in 2014.|
+2011|soc|反国光石化等环保运动|Environmental movements|大型石化案停建。|A major petrochemical plan was dropped.|
+2013|soc|洪仲丘事件与军审改革|Army conscript death|平时军事审判移交司法。|Peacetime military trials moved to civil courts.|
+2014|soc|太阳花学运|Sunflower movement|占领立法院23天。|Students held the legislature for 23 days.|c
+2014|pol|九合一选举|Nine-in-one elections|国民党大败，柯文哲任台北市长。|The KMT lost badly; Ko Wen-je took Taipei.|
+2015|dip|马习会|Ma–Xi meeting|11月于新加坡。|In Singapore in November.|c
+2016|pol|蔡英文当选、民进党首次国会过半|Tsai wins with legislative majority|首位女总统。|The first woman president.|
+2016|soc|总统向原住民族道歉|Apology to Indigenous peoples|8月1日代表政府道歉。|Delivered on 1 August.|
+2017|pol|《促进转型正义条例》与年金改革|Transitional justice and pensions|清查威权象征与党产。|Authoritarian legacies and party assets examined.|
+2018|pol|九合一选举与公投绑大选|Elections and ten referendums|韩国瑜当选高雄市长。|Han Kuo-yu took Kaohsiung.|
+2019|soc|同性婚姻合法化|Same-sex marriage|亚洲首例。|The first in Asia.|
+2019|dip|习近平提“台湾方案”，蔡拒一国两制|Xi's 'Taiwan plan' rejected|香港事件也影响台湾舆论。|Events in Hong Kong shaped opinion too.|c
+2020|pol|蔡英文连任|Tsai re-elected|得票817万。|With 8.17 million votes.|
+2020|dis|新冠疫情|COVID-19|早期边境管控成效受关注。|Early border controls drew notice.|
+2021|dis|太鲁阁号事故与大旱|Train disaster and drought|49人死亡的铁路事故。|A rail crash killed 49.|
+2022|war|佩洛西访台与环台军演|Pelosi visit and drills|解放军大规模军演。|Large PLA exercises followed.|c
+2022|pol|兵役延长为一年|Conscription back to one year|2024年起实施。|From 2024.|
+2023|dip|洪都拉斯等断交、蔡访美过境|Allies lost; Tsai's US transit|邦交国减至13个后又减。|The number of formal allies kept falling.|c
+2024|pol|赖清德当选、立院三党不过半|Lai wins; split legislature|赖清德得票40.05%。|Lai took 40.05 per cent.|
+2024|dis|花莲0403地震|Hualien earthquake|规模7.2，25年来最强。|Magnitude 7.2, the strongest in 25 years.|
+2025|pol|大罢免全数失败|Recall votes all fail|针对国民党立委的罢免无一通过。|No KMT lawmaker was recalled.|
+2025|pol|宪法法庭判决与争议|Disputed court ruling|12月裁定2025年修法违宪，朝野见解对立。|In December it struck down 2025 amendments; the parties disagree.|
+2025|war|“正义使命-2025”环台军演|'Justice Mission 2025' drills|解放军12月大规模演习。|Large PLA exercises in December.|c
+2026|eco|台美贸易与投资协议|US trade and investment deal|关税降至15%，台企投资2500亿美元。|Tariff cut to 15% with US$250bn investment pledged.|
+2026|dip|郑习会与特朗普访华|Cheng–Xi and Trump in Beijing|4月、5月先后举行，台湾是焦点。|In April and May, with Taiwan in focus.|c
+2026|pol|11月地方选举与核电公投|Local elections and nuclear referendum|国民党11席、民进党10席、无党籍1席；废除非核家园政策公投通过。|KMT 11, DPP 10, independent 1; the nuclear-free policy was voted down.|
+2026|dip|G20后两岸与美方说法不一|Differing accounts after the G20|中美对特习晚宴涉台内容说法不同；军售案待决。|China and the US described the talk differently; an arms package was pending.|c
+-6000|soc|海面上升，台湾成为海岛|Seas rise and Taiwan becomes an island|末次冰期结束后海峡形成。|The strait formed after the last ice age.|
+-500|cul|圆山贝丘与聚落扩大|Yuanshan shell mounds|台北盆地湖滨出现大型聚落。|Large villages lined the lake in the Taipei basin.|
+1540|cul|葡萄牙人地图出现“福尔摩沙”|'Formosa' enters European charts|确切年代与首用者难考。|The first use is hard to date.|
+1644|pol|荷兰地方会议制度化|Annual village assemblies|以权杖授予村社长老，建立间接统治。|Elders received staffs of office in a form of indirect rule.|
+1684|soc|渡台禁令与限制|Restrictions on crossing|渡海须领照，限携眷。具体内容史家有讨论。|Permits were needed and families restricted; details are debated.|c
+1699|war|吞霄与北投社起事|Northern villages revolt|原住民村社反抗通事与劳役。|Villages rose against interpreters and forced labour.|
+1704|pol|府城建崇文书院等书院|Academies open in the capital|清代书院教育展开。|Academy education spread.|
+1722|pol|立石为界，限入番地|Boundary stones|朱一贵事件后划界禁止越垦。|Lines were drawn after the 1721 revolt.|
+1758|soc|赐平埔族群汉姓|Han surnames given to Plains peoples|同化政策的一环。|Part of assimilation.|
+1788|pol|设屯制，募“熟番”守隘|Indigenous military colonies|林爽文事件后建立。|Set up after the Lin revolt.|
+1804|soc|平埔族群集体东迁宜兰、埔里|Plains peoples move east and inland|土地流失促成大迁徙。|Loss of land drove migrations.|
+1823|cul|郑用锡中进士|Cheng Yung-hsi passes the imperial exam|台湾士绅阶层成形的标志。|A sign of a rising local elite.|
+1885|eco|架设海底电缆与电报|Telegraph and undersea cable|连接台湾与福建。|It linked Taiwan to Fujian.|c
+1888|eco|台湾邮政开办|Modern post office|刘铭传新政之一。|One of Liu's reforms.|
+1896|soc|芝山岩事件|Zhishanyan incident|六名日本教师遇害。|Six Japanese teachers were killed.|
+1896|cul|国语传习所设立|Japanese-language schools|殖民教育开端。|The start of colonial schooling.|
+1897|soc|国籍选择期限届满|Deadline to choose nationality|可离台保留清籍，多数人留下。|Islanders could leave to stay Qing subjects; most stayed.|
+1900|soc|放足断发运动|Anti-footbinding movement|台北天然足会成立。|A natural-feet society formed in Taipei.|
+1907|war|北埔事件|Beipu incident|客家人与赛夏人参与的抗日事件。|An anti-Japanese rising by Hakka and Saisiyat.|
+1913|war|苗栗事件（罗福星）|Miaoli incident|数百人被审判处刑。|Hundreds were tried and many executed.|
+1918|eco|阿里山林场与森林铁路客运|Alishan forestry railway|林业开发高峰。|The height of logging.|
+1922|eco|蓬莱米推广|Ponlai rice spreads|矶永吉等培育，外销日本。|Bred by Iso Eikichi and sold to Japan.|
+1925|cul|首部台湾白话文学论战|New literature debates|张我军引进五四新文学观念。|Zhang Wo-chun brought in May Fourth ideas.|
+1945|soc|台湾光复后国语推行|Mandarin promotion begins|官方语言由日语转为华语。|The official language switched from Japanese.|
+1951|eco|公地放领|Public land released|日产公地卖给佃农。|Former Japanese land was sold to tenants.|
+1955|soc|孙立人事件|Sun Li-jen affair|名将被长期软禁。|The general was put under house arrest.|
+1956|eco|中部横贯公路开工|Cross-island highway begun|大量退伍军人投入，1960年通车。|Veterans built it; it opened in 1960.|
+1962|cul|台湾电视公司开播|Television begins|进入电视时代。|The TV age arrived.|
+1970|dip|刺蒋案（纽约）|New York attempt on Chiang Ching-kuo|黄文雄开枪未中。|Peter Huang fired and missed.|
+1970|dip|保钓运动|Diaoyutai movement|留学生与学生抗议美日交接。|Students protested the US handover to Japan.|
+1972|eco|客厅即工厂与小康计划|Living-room factories|家庭代工带动外销。|Home piecework fed exports.|
+1979|eco|开放观光出国|Overseas travel allowed|台湾居民可申请出国观光。|Residents could travel abroad for tourism.|
+1980|soc|林宅血案|Lin family murders|林义雄家属遇害，案件至今未破。|Lin Yi-hsiung's family were killed; unsolved.|
+1981|soc|陈文成命案|Death of Chen Wen-chen|旅美学者返台后离奇死亡。|A US-based scholar died after police questioning.|
+1984|cul|台湾新电影浪潮|New Cinema|侯孝贤、杨德昌等受国际瞩目。|Directors Hou and Yang drew world notice.|
+1987|soc|二二八和平运动|228 peace campaign|要求公布真相。|A call for the truth.|
+1994|soc|教改大游行|Education reform march|推动教育改革。|It pushed school reform.|
+1998|dip|与南非断交|South Africa switches ties|1998年南非改与北京建交。|South Africa recognised Beijing instead.|c
+2001|eco|开放台商大陆投资限制松绑|Investment rules eased|“积极开放、有效管理”。|'Active opening, effective management'.|c
+2007|cul|以台湾名义申请加入联合国|UN bid under the name Taiwan|未获受理。|It was not accepted.|c
+2012|pol|马英九连任|Ma re-elected|得票51.6%。|With 51.6 per cent.|
+2014|soc|高雄气爆与食安风波|Kaohsiung gas blasts; food scandal|气爆逾30人死亡。|More than 30 died in the blasts.|
+2016|dip|南海仲裁案|South China Sea ruling|台北不接受对太平岛的认定。|Taipei rejected the finding on Itu Aba.|c
+2020|soc|罢免韩国瑜通过|Han Kuo-yu recalled|首位被罢免的直辖市长。|The first special-city mayor to be recalled.|
+2021|dip|立陶宛设“台湾代表处”|Lithuania's 'Taiwanese' office|北京降低与立陶宛外交级别。|Beijing downgraded ties with Vilnius.|c
+2023|eco|台积电熊本、亚利桑那厂与德国厂|TSMC goes global|海外设厂成为地缘议题。|Overseas fabs became a geopolitical matter.|

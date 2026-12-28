@@ -1,0 +1,91 @@
+# a|b|type(f family,w work/appoint,r rival,m mentor/influence,s successor)|zh|en
+郑芝龙|郑成功|f|父子|father and son
+郑成功|郑经|f|父子|father and son
+郑经|郑克塽|f|父子|father and son
+郑经|陈永华|w|倚重为谋臣|chief adviser
+郑经|刘国轩|w|主将|leading general
+郑成功|揆一|r|围城与投降|siege and surrender
+郑成功|何斌|w|通事献图|interpreter and informant
+郑芝龙|颜思齐|w|海上同伙|partners at sea
+施琅|郑成功|r|原为部将后结仇|former officer turned enemy
+施琅|郑克塽|r|澎湖决战|victor over him
+施琅|刘国轩|r|澎湖对阵|opposed at Penghu
+甘治士|尤罗伯|w|前后传教同工|fellow missionaries
+揆一|郭怀一|r|前任时期起事|revolt before his term
+刘铭传|刘璈|r|参劾冲突|bitter dispute
+刘铭传|邵友濂|s|继任巡抚|successor
+邵友濂|唐景崧|s|继任巡抚|successor
+唐景崧|丘逢甲|w|台湾民主国|1895 republic
+唐景崧|刘永福|w|台湾民主国|1895 republic
+马偕|李春生|w|大稻埕往来|Dadaocheng circle
+马雅各|巴克礼|w|长老教会同工|Presbyterian mission
+儿玉源太郎|后藤新平|w|任用民政长官|appointed civil administrator
+后藤新平|新渡户稻造|w|延聘改良糖业|hired him for sugar
+林献堂|蒋渭水|w|文化协会同志|Cultural Association
+林献堂|蔡培火|w|议会请愿|petition campaign
+蒋渭水|赖和|w|文化协会同志|Cultural Association
+蒋渭水|谢雪红|r|路线不同|different lines
+杨逵|赖和|m|赖和提携|mentored by Lai Ho
+莫那·鲁道|花冈一郎|w|雾社同族|same community
+蒋介石|蒋经国|f|父子|father and son
+蒋介石|陈诚|w|最重要部属、副总统|deputy and vice president
+蒋介石|孙立人|r|软禁|placed him under house arrest
+蒋介石|吴国桢|r|决裂|split
+蒋介石|雷震|r|下狱|jailed him
+蒋介石|胡适|w|聘任中研院长|appointed him
+蒋介石|李宗仁|r|内战后期权力争夺|power struggle
+蒋介石|严家淦|w|副总统|vice president
+蒋介石|陈仪|w|任命后又处决|appointed, later executed
+雷震|胡适|w|《自由中国》同道|Free China journal
+雷震|殷海光|w|《自由中国》主笔|the journal's writer
+雷震|高玉树|w|筹组新党|party plans
+蒋经国|孙运璿|w|任用阁揆|named him premier
+蒋经国|李国鼎|w|重用财经官员|relied on him
+蒋经国|李登辉|m|提拔为副总统|promoted him
+蒋经国|谢东闵|w|副总统|vice president
+孙运璿|张忠谋|w|任内延揽科技人才的政策环境|policies that drew talent
+李国鼎|张忠谋|w|力邀返台主持工研院与台积电|brought him to Taiwan
+张忠谋|曹兴诚|r|晶圆代工竞争|foundry rivals
+黄仁勋|张忠谋|w|长期合作伙伴|long-time partners
+黄仁勋|苏姿丰|r|AI芯片竞争|AI chip rivals
+施明德|黄信介|w|美丽岛同志|Formosa movement
+施明德|吕秀莲|w|美丽岛同案|co-defendants
+施明德|陈菊|w|美丽岛同案|co-defendants
+施明德|林义雄|w|美丽岛同案|co-defendants
+施明德|高俊明|w|藏匿受庇护|sheltered by him
+黄信介|陈水扁|m|党外前辈|elder of the opposition
+陈水扁|吕秀莲|w|副总统|vice president
+陈水扁|苏贞昌|w|阁揆|premier
+陈水扁|游锡堃|w|阁揆|premier
+陈水扁|谢长廷|w|阁揆|premier
+陈水扁|唐飞|w|阁揆|premier
+陈水扁|张俊雄|w|阁揆|premier
+陈水扁|连战|r|2004大选|2004 election
+陈水扁|宋楚瑜|r|2000大选|2000 election
+李登辉|郝柏村|r|权力与路线之争|clash over direction
+李登辉|连战|m|提拔接班|groomed him
+李登辉|宋楚瑜|r|从重用到决裂|ally turned rival
+李登辉|彭明敏|r|1996大选|1996 election
+李登辉|辜振甫|w|两岸谈判代表|cross-strait envoy
+李登辉|蔡英文|m|任内参与两岸论述|she drafted policy in his term
+连战|宋楚瑜|r|2000年分裂|split in 2000
+连战|马英九|s|党主席接班之争时代|party leadership succession
+马英九|王金平|r|2013年政争|2013 feud
+马英九|萧万长|w|副总统|vice president
+马英九|吴敦义|w|阁揆、副总统|premier and vice president
+马英九|刘兆玄|w|阁揆|premier
+马英九|江宜桦|w|阁揆|premier
+马英九|蔡英文|r|2012大选|2012 election
+蔡英文|陈建仁|w|副总统、阁揆|vice president and premier
+蔡英文|赖清德|s|继任总统|succeeded her
+蔡英文|苏贞昌|w|阁揆|premier
+蔡英文|韩国瑜|r|2020大选|2020 election
+蔡英文|唐凤|w|任命入阁|brought into cabinet
+赖清德|萧美琴|w|副总统|vice president
+赖清德|卓荣泰|w|阁揆|premier
+赖清德|柯文哲|r|2024大选|2024 election
+赖清德|韩国瑜|r|府院与国会对峙|executive vs legislature
+郑丽文|韩国瑜|w|国民党同僚|KMT colleagues
+侯孝贤|杨德昌|w|台湾新电影同代|New Cinema peers
+侯孝贤|李安|w|台湾电影两代代表|leading directors
+白先勇|三毛|w|同代作家|writers of an era

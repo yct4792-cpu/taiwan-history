@@ -1,0 +1,90 @@
+# regime|start|end|zh|en|born|died|note_zh|note_en
+nl|1624|1625|宋克|Martinus Sonck||1625|首任长官，任内开始经营大员。|First governor; began the Tayouan base.
+nl|1625|1627|德韦特|Gerard de With|||处理与日本商人的关税争议。|Faced tariff disputes with Japanese traders.
+nl|1627|1629|奴易兹|Pieter Nuyts|1598|1655|任内爆发滨田弥兵卫事件。|The Hamada Yahei incident occurred in his term.
+nl|1629|1636|普特曼斯|Hans Putmans|||征服麻豆社，扩大统治范围。|Subdued Mattau and widened control.
+nl|1636|1640|范德堡|Johan van der Burg||1640|任内病逝。|Died in office.
+nl|1640|1643|特劳登纽斯|Paulus Traudenius||1643|1642年驱逐北部西班牙人。|Expelled the Spanish in 1642.
+nl|1643|1644|勒麦尔|Maximiliaan le Maire|||任期短暂。|Served briefly.
+nl|1644|1646|卡朗|François Caron|1600|1673|推动稻米、甘蔗种植。|Promoted rice and sugar.
+nl|1646|1649|欧沃德|Pieter Overtwater|||加强税收与村社管理。|Tightened taxes and village administration.
+nl|1649|1653|费尔堡|Nicolaes Verburg|||任内爆发郭怀一事件。|The Guo Huaiyi uprising occurred.
+nl|1653|1656|凯撒|Cornelis Caesar||1657|筑普罗民遮城。|Built Fort Provintia.
+nl|1656|1662|揆一|Frederick Coyett|1615|1687|末任长官，向郑成功投降，后撰《被遗误的台湾》。|Last governor; surrendered to Koxinga and later wrote 'Neglected Formosa'.
+es|1626|1629|卡黎尼奥（开拓者）|Antonio Carreño de Valdés|||率军占领鸡笼；此处只列开拓者，其后守将未收录。|Led the landing at Keelung; later commanders are not listed.
+zh|1662|1662|郑成功|Zheng Chenggong (Koxinga)|1624|1662|取台建政，数月后病逝。|Took Taiwan and died months later.
+zh|1662|1681|郑经|Zheng Jing|1642|1681|经营台湾、对外通商，参与三藩之乱。|Built up the island and trade; joined the war on the mainland.
+zh|1681|1683|郑克塽|Zheng Keshuang|1670|1707|年幼继位，1683年降清。|A child ruler who surrendered in 1683.
+qf|1684|1689|蒋毓英|Jiang Yuying|||首任台湾知府，主修最早的府志。|First prefect; compiled the earliest gazetteer.
+qf|1710|1718|陈璸|Chen Bin|1656|1718|历任台湾知县、台厦道，以清廉著称。|Magistrate and circuit intendant known for honesty.
+qf|1837|1841|曹谨（凤山知县）|Cao Jin|1787|1849|开凿曹公圳。|Built the Caogong canals.
+qf|1838|1843|姚莹（台湾道）|Yao Ying|1785|1853|鸦片战争时期主持台湾防务。|Led the defence during the Opium War.
+qf|1874|1875|沈葆桢（钦差大臣）|Shen Baozhen|1820|1879|处理牡丹社事件，推动开山抚番与增设府县。|Handled the Mudan crisis and reorganised the island.
+qf|1875|1878|丁日昌（福建巡抚）|Ding Richang|1823|1882|推动矿务、电报。|Promoted mining and telegraph.
+qf|1881|1885|刘璈（台湾道）|Liu Ao|1829|1887|中法战争时守台南，后因与刘铭传冲突被参劾。|Defended the south; impeached after clashing with Liu Mingchuan.
+qf|1885|1891|刘铭传（首任巡抚）|Liu Mingchuan|1836|1896|铁路、电报、清赋与“理番”。|Railway, telegraph, land tax and campaigns in the hills.
+qf|1891|1894|邵友濂（巡抚）|Shao Youlian|1840|1901|缩减新政开支。|Cut back the reforms.
+qf|1894|1895|唐景崧（巡抚）|Tang Jingsong|1841|1903|末任巡抚，台湾民主国总统，事败内渡。|Last governor; president of the short-lived republic.
+jp|1895|1896|桦山资纪|Kabayama Sukenori|1837|1922|首任总督，海军出身。|First governor-general, a navy man.
+jp|1896|1896|桂太郎|Katsura Taro|1848|1913|任期数月，后任日本首相。|Served months; later prime minister.
+jp|1896|1898|乃木希典|Nogi Maresuke|1849|1912|治安与财政困难。|Struggled with unrest and finances.
+jp|1898|1906|儿玉源太郎|Kodama Gentaro|1852|1906|与后藤新平确立殖民统治体制。|With Goto Shinpei built the colonial system.
+jp|1906|1915|佐久间左马太|Sakuma Samata|1844|1915|发动“理蕃”战争。|Waged the mountain campaigns.
+jp|1915|1918|安东贞美|Ando Teibi|1853|1932|任内发生噍吧哖事件。|The Tapani incident occurred.
+jp|1918|1919|明石元二郎|Akashi Motojiro|1864|1919|推动电力与教育，任内病逝，葬台湾。|Power and schooling; died in office, buried in Taiwan.
+jp|1919|1923|田健治郎|Den Kenjiro|1855|1930|首任文官总督。|First civilian governor.
+jp|1923|1924|内田嘉吉|Uchida Kakichi|1866|1933|治警事件。|The Police Law arrests.
+jp|1924|1926|伊泽多喜男|Izawa Takio|1869|1949|缩减财政。|Retrenchment.
+jp|1926|1928|上山满之进|Kamiyama Mitsunoshin|1869|1938|推动台北帝大设立。|Set up the imperial university.
+jp|1928|1929|川村竹治|Kawamura Takeji|1871|1955|任期短。|A short term.
+jp|1929|1931|石塚英藏|Ishizuka Eizo|1866|1942|因雾社事件下台。|Resigned over Wushe.
+jp|1931|1932|太田政弘|Ota Masahiro|1871|1951|雾社事件善后。|Dealt with the aftermath of Wushe.
+jp|1932|1932|南弘|Minami Hiroshi|1869|1946|任期约两个月。|About two months in office.
+jp|1932|1936|中川健藏|Nakagawa Kenzo|1875|1944|地方选举与博览会。|Local elections and the exposition.
+jp|1936|1940|小林跻造|Kobayashi Seizo|1877|1962|恢复武官总督，推皇民化。|A military governor again; began imperialisation.
+jp|1940|1944|长谷川清|Hasegawa Kiyoshi|1883|1970|战时动员。|Wartime mobilisation.
+jp|1944|1945|安藤利吉|Ando Rikichi|1884|1946|末任总督，签署投降。|Last governor-general; signed the surrender.
+pv|1945|1947|陈仪（行政长官）|Chen Yi|1883|1950|二二八事件时主政，后被处决（另案）。|Governed during the 228 Incident; later executed on other charges.
+pv|1947|1949|魏道明|Wei Tao-ming|1901|1978|改设省政府后首任主席。|First provincial governor.
+pv|1949|1949|陈诚|Chen Cheng|1898|1965|实施戒严与三七五减租。|Declared martial law and cut rents.
+pv|1949|1953|吴国桢|K. C. Wu|1903|1984|后与当局决裂赴美。|Broke with the regime and left for the US.
+pv|1953|1954|俞鸿钧|O. K. Yui|1898|1960|后任行政院长。|Later premier.
+pv|1954|1957|严家淦|Yen Chia-kan|1905|1993|后任总统。|Later president.
+pv|1957|1962|周至柔|Chou Chih-jou|1899|1986|空军出身。|An air force general.
+pv|1962|1969|黄杰|Huang Chieh|1902|1995|陆军出身。|An army general.
+pv|1969|1972|陈大庆|Chen Ta-ching|1904|1973|陆军出身。|An army general.
+pv|1972|1978|谢东闵|Hsieh Tung-min|1908|2001|首位本省籍省主席。|First Taiwan-born governor.
+pv|1978|1981|林洋港|Lin Yang-kang|1927|2013|后任司法院长。|Later head of the Judicial Yuan.
+pv|1981|1984|李登辉|Lee Teng-hui|1923|2020|后任副总统、总统。|Later vice president and president.
+pv|1984|1990|邱创焕|Chiu Chuang-huan|1925|2020|解严过渡期。|Served through the end of martial law.
+pv|1990|1993|连战|Lien Chan|1936||后任行政院长、副总统。|Later premier and vice president.
+pv|1993|1998|宋楚瑜（1994起民选省长）|James Soong|1942||唯一民选台湾省长。|The only elected provincial governor.
+pv|1998|2000|赵守博|Chao Shou-po|1941||省府精简后首任主席。|First chair of the slimmed province.
+pm|1950|1954|陈诚|Chen Cheng|1898|1965|推动土地改革。|Drove land reform.
+pm|1954|1958|俞鸿钧|O. K. Yui|1898|1960|经济稳定期。|Economic stabilisation.
+pm|1958|1963|陈诚|Chen Cheng|1898|1965|第二次组阁，兼任副总统。|Second term, while vice president.
+pm|1963|1972|严家淦|Yen Chia-kan|1905|1993|出口导向起飞。|Export-led take-off.
+pm|1972|1978|蒋经国|Chiang Ching-kuo|1910|1988|十大建设。|The Ten Major Projects.
+pm|1978|1984|孙运璿|Sun Yun-suan|1913|2006|科技产业政策。|Technology policy.
+pm|1984|1989|俞国华|Yu Kuo-hwa|1914|2000|经济自由化。|Economic liberalisation.
+pm|1989|1990|李焕|Lee Huan|1917|2010|民主化过渡。|The democratic transition.
+pm|1990|1993|郝柏村|Hau Pei-tsun|1919|2020|军人组阁引发抗议。|A general as premier drew protests.
+pm|1993|1997|连战|Lien Chan|1936||全民健保开办。|Health insurance launched.
+pm|1997|2000|萧万长|Vincent Siew|1939||应对亚洲金融风暴。|Handled the Asian financial crisis.
+pm|2000|2000|唐飞|Tang Fei|1932||政党轮替首任院长。|First premier after the transfer of power.
+pm|2000|2002|张俊雄|Chang Chun-hsiung|1938||停建核四引发政争。|Halted the fourth nuclear plant, causing a crisis.
+pm|2002|2005|游锡堃|Yu Shyi-kun|1948||任内举行首次公投。|Held the first referendum.
+pm|2005|2006|谢长廷|Frank Hsieh|1946||高雄捷运时期。|Former Kaohsiung mayor.
+pm|2006|2007|苏贞昌|Su Tseng-chang|1947||第一次组阁。|First term as premier.
+pm|2007|2008|张俊雄|Chang Chun-hsiung|1938||第二次组阁。|Second term.
+pm|2008|2009|刘兆玄|Liu Chao-shiuan|1943||因八八风灾下台。|Left after Typhoon Morakot.
+pm|2009|2012|吴敦义|Wu Den-yih|1948||ECFA时期。|The ECFA years.
+pm|2012|2013|陈冲|Sean Chen|1949||财金背景。|A finance specialist.
+pm|2013|2014|江宜桦|Jiang Yi-huah|1960||太阳花学运时期。|The Sunflower movement period.
+pm|2014|2016|毛治国|Mao Chi-kuo|1948||九合一败选后接任。|Took over after the 2014 defeat.
+pm|2016|2016|张善政|Chang San-cheng|1954||过渡内阁。|A caretaker cabinet.
+pm|2016|2017|林全|Lin Chuan|1951||蔡英文首任阁揆。|Tsai's first premier.
+pm|2017|2019|赖清德|William Lai|1959||后任副总统、总统。|Later vice president and president.
+pm|2019|2023|苏贞昌|Su Tseng-chang|1947||疫情期间主政。|Led through the pandemic.
+pm|2023|2024|陈建仁|Chen Chien-jen|1951||流行病学家。|An epidemiologist.
+pm|2024||卓荣泰|Cho Jung-tai|1959||面对朝小野大。|Faces an opposition majority.

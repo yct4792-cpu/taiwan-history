@@ -1,0 +1,22 @@
+# year|zh|en|body_zh|body_en
+-4000|南岛语族从台湾出发？|Did the Austronesians start here?|从马达加斯加到复活节岛，许多民族的语言有亲缘关系。台湾原住民语言内部差异最大，语言学家因此认为这里可能是最早的起点之一。|From Madagascar to Easter Island many languages are related. Taiwan's are the most diverse, so linguists see it as a likely starting point.
+1583|“福尔摩沙”|'Formosa'|传说葡萄牙水手望见岛屿时赞叹“Ilha Formosa”（美丽之岛）。确切出处难考，但这个名字在西方沿用数百年。|Portuguese sailors are said to have exclaimed 'Ilha Formosa'. The exact source is hard to trace, yet the name lasted centuries in the West.
+1640|大肚王国|The Kingdom of Middag|台中一带有跨村社的联盟，首领被称为“大肚王”。它不是现代意义的国家，却长期让荷兰人和郑氏无法直接统治。|An alliance of villages under a paramount chief. Not a modern state, but it held off direct rule for decades.
+1661|热兰遮城的九个月|Nine months at Zeelandia|郑成功带两万余人渡海，荷兰守军远少于此。断水、缺粮和援军失利后，揆一签约，荷兰人带着部分财物离开。|Koxinga crossed with over 20,000 men against a far smaller garrison. Cut off and without relief, Coyett signed and sailed away.
+1683|差点被放弃的岛|The island nearly given up|清廷有人认为台湾“弹丸之地”，应迁回居民。施琅上《台湾弃留疏》力主保留。|Some officials wanted the settlers brought home. Shi Lang wrote a memorial arguing to keep it.
+1721|鸭母王|The Duck King|朱一贵以养鸭为业，传说鸭群听他号令。起事一度攻占府城，数月后失败。|Zhu Yigui raised ducks that, legend says, obeyed his orders. His revolt took the capital, then failed within months.
+1769|吴凤传说|The Wu Feng legend|课本曾说通事吴凤舍身感化原住民停止猎首。原住民团体指其为虚构并带有歧视，1980年代后从课本移除。|Textbooks said the interpreter Wu Feng died to end headhunting. Indigenous groups called it a biased fiction and it was removed.
+1872|马偕与拔牙|Mackay the tooth-puller|加拿大传教士马偕到淡水行医办学，据说拔了两万多颗牙。|The Canadian missionary ran clinics and schools in Tamsui and reportedly pulled over 20,000 teeth.
+1891|刘铭传的火车|Liu Mingchuan's train|台北到新竹的铁路在清末完成，传说火车爬坡不顺时乘客要下车帮忙推。|The Qing line was so steep that, legend says, passengers got off to push.
+1895|黄虎旗|The yellow tiger flag|台湾民主国以蓝地黄虎为旗，寓意与清朝黄龙旗相对而又不忘旧朝。原件下落成谜，台博馆藏有摹本。|The 1895 republic flew a yellow tiger on blue, echoing the Qing dragon. The National Taiwan Museum holds a painted copy.
+1930|八田与一与乌山头|Hatta and the reservoir|日本技师八田与一用十年建成乌山头水库与嘉南大圳。战后仍有人每年纪念他；铜像2017年遭破坏，可见记忆也有分歧。|The engineer spent ten years on the reservoir and canals. Some still honour him; his statue was vandalised in 2017, so memories differ.
+1931|嘉农棒球|The Kano baseball team|嘉义农林学校由汉人、原住民与日本学生组队，1931年打进甲子园决赛，后拍成电影《KANO》。|A Chiayi farm school team of Han, Indigenous and Japanese boys reached the 1931 Koshien final, later filmed as 'KANO'.
+1947|一包私烟|A pack of contraband|2月27日台北缉烟员打伤女贩，并开枪致路人死亡。隔天抗议扩大，成为二二八事件。|On 27 February agents hurt a woman selling cigarettes and shot a bystander. Protests spread the next day.
+1949|四万换一元|40,000 to 1|战后通货膨胀严重，改发新台币，旧台币四万元换一元。|With runaway inflation, 40,000 old dollars became one new dollar.
+1968|红叶少棒|The Red Leaf team|台东布农族红叶小学少棒队击败来访的日本队，掀起全台棒球热。|A Bunun school team from Taitung beat visiting Japanese players and set off a baseball craze.
+1979|美丽岛大审|The Formosa trials|人权日高雄游行引发冲突，多名党外领袖受审。辩护律师中陈水扁、谢长廷等人日后成为政治要角。|A rights rally ended in clashes and trials. Defence lawyers including Chen Shui-bian became leading politicians.
+1987|只帮别人做芯片|Making chips only for others|张忠谋创办台积电时，许多人怀疑“只代工、不设计”能否赚钱。后来无晶圆厂设计公司兴起，这个模式成了全球产业支柱。|Many doubted a factory that designs nothing could pay. Fabless designers boomed and the model became a pillar of the industry.
+1990|广场上的百合|Lilies on the square|学生在台北中正纪念堂静坐，以野百合为象征，要求解散国民大会。李登辉接见代表。|Students sat in at the memorial hall under the wild lily, asking for the Assembly to go. President Lee met them.
+1996|导弹下投票|Voting under missiles|首次总统直选前，解放军在基隆、高雄外海试射导弹，投票率仍高。|Missiles landed off Keelung and Kaohsiung before the first direct vote, yet turnout stayed high.
+1999|九二一的凌晨|Before dawn, 21 September|规模7.3地震重创中部。此后建筑法规与救灾体系大改，多国派救援队来台。|A magnitude 7.3 quake hit central Taiwan. Building codes and disaster response were overhauled.
+2014|太阳花与黑色衣服|The Sunflower sit-in|一束媒体拍到的向日葵成为运动名称；学生占领立法院23天后撤离。|A sunflower sent to the chamber gave the movement its name; students left after 23 days.

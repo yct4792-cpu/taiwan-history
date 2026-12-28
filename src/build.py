@@ -1,23 +1,45 @@
-"""Run: python3 -I build.py (from anywhere). Writes the installable phone app into the repo root."""
-import pathlib,re
-from PIL import Image,ImageDraw
-src=pathlib.Path(__file__).resolve().parent; out=src.parent
-geo=(src/"geo.js").read_text()
-html=(src/"template.html").read_text().replace("__GEO__",geo).replace("__CONTENT__",(src/"content.js").read_text())
-app=out; app.mkdir(exist_ok=True)
-tw=re.search(r'tw:"([^"]*)"',geo).group(1)
-polys=[[tuple(map(float,p.split())) for p in sub.strip("MZ").split("L")] for sub in re.findall(r"M[^Z]*Z",tw)]
-main=max(polys,key=len)
-def icon(size,pad,name):
-    s=1024; im=Image.new("RGB",(s,s),"#0f6e6a"); d=ImageDraw.Draw(im)
-    xs=[p[0] for p in main]; ys=[p[1] for p in main]; w=max(xs)-min(xs); h=max(ys)-min(ys)
-    k=s*(1-2*pad)/h; ox=(s-w*k)/2; oy=s*pad
-    d.polygon([((x-min(xs))*k+ox,(y-min(ys))*k+oy) for x,y in main],fill="#f4f8f7")
-    im.resize((size,size),Image.LANCZOS).save(app/name)
-icon(192,.1,"icon-192.png"); icon(512,.1,"icon-512.png"); icon(512,.2,"icon-maskable.png"); icon(180,.1,"apple-touch-icon.png")
-(app/"manifest.webmanifest").write_text('{"name":"台湾全史","short_name":"台湾全史","start_url":"./","scope":"./","display":"standalone","background_color":"#f4f8f7","theme_color":"#f4f8f7","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icon-maskable.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}')
-(app/"sw.js").write_text('const C="tw-v1",F=["./","index.html","manifest.webmanifest","icon-192.png","icon-512.png"];\nself.addEventListener("install",e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F)).then(()=>self.skipWaiting())));\nself.addEventListener("activate",e=>e.waitUntil(clients.claim()));\nself.addEventListener("fetch",e=>{if(e.request.method!=="GET")return;e.respondWith(fetch(e.request).then(r=>{if(r.ok){const k=r.clone();caches.open(C).then(c=>c.put(e.request,k))}return r}).catch(()=>caches.match(e.request)))});\n')
-head='<link rel="manifest" href="manifest.webmanifest">\n<link rel="apple-touch-icon" href="apple-touch-icon.png">\n<link rel="icon" href="icon-192.png">'
-sw='<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});</script>'
-(app/"index.html").write_text(html.replace("<!--PWA-->",head).replace("<!--SW-->",sw))
-print("built",len(html))
+"""Run: python3 -I src/build.py  -> writes data.js from src/data/*.txt and src/strait.js, and bumps the cache version in sw.js."""
+import json, pathlib, hashlib, re
+src = pathlib.Path(__file__).resolve().parent; root = src.parent
+
+def rows(name, fields):
+    out = []
+    for n, line in enumerate((src / "data" / name).read_text().splitlines(), 1):
+        if not line.strip() or line.startswith("#"):
+            continue
+        v = line.split("|")
+        assert len(v) == len(fields), f"{name}:{n}: {len(v)} fields, want {len(fields)}: {line[:60]}"
+        out.append(dict(zip(fields, v)))
+    return out
+
+def nums(rs, *keys):
+    for r in rs:
+        for k in keys:
+            r[k] = (float(r[k]) if "." in r[k] else int(r[k])) if r[k] else None
+    return rs
+
+D = {}
+D["periods"] = nums(rows("periods.txt", "id g s e ap k zh en cz ce fz fe dz de hz he wz we".split()), "s", "e", "ap", "k")
+D["events"] = nums(rows("events.txt", "y c zh en dz de f".split()), "y")
+D["events"].sort(key=lambda r: r["y"])
+D["rulers"] = nums(rows("rulers.txt", "r s e zh en b d nz ne".split()), "s", "e", "b", "d")
+D["pres"] = nums(rows("pres.txt", "s e zh en b d party vz ve hz he nz ne".split()), "b", "d")
+D["elections"] = [{"y": int(r["y"]), "c": [{"zh": a, "en": b, "v": float(c), "p": p} for a, b, c, p in (x.split(":") for x in r["c"].split(";"))]} for r in rows("elections.txt", "y t c".split())]
+D["population"] = [[int(a), float(b)] for a, b in (l.split("|") for l in (src / "data/population.txt").read_text().split() if "|" in l)]
+D["people"] = nums(rows("people.txt", "c zh en b d dz de".split()), "b", "d")
+D["laws"] = nums(rows("laws.txt", "t y zh en dz de f".split()), "y")
+D["world"] = nums(rows("world.txt", "y rz re zh en dz de".split()), "y")
+D["rel"] = rows("rel.txt", "a b t zh en".split())
+D["stories"] = nums(rows("stories.txt", "y zh en bz be".split()), "y")
+D["places"] = nums(rows("places.txt", "oz oe nz ne lon lat mz me".split()), "lon", "lat")
+D["counties"] = rows("counties.txt", "code zh en sz se rz re since wz we oz oe mz me".split())
+for c in D["counties"]:
+    c["since"] = int(c["since"])
+
+(root / "data.js").write_text("const D=" + json.dumps(D, ensure_ascii=False, separators=(",", ":")) + ";\n" + (src / "strait.js").read_text())
+
+files = ["index.html", "app.js", "data.js", "lib/tw-map.js", "lib/region.js", "manifest.webmanifest", "icon-192.png", "icon-512.png"]
+h = hashlib.md5(b"".join((root / f).read_bytes() for f in files if (root / f).exists())).hexdigest()[:8]
+sw = (root / "sw.js").read_text()
+(root / "sw.js").write_text(re.sub(r"const C = 'tw-[^']*';", f"const C = 'tw-{h}';", sw))
+print({k: len(v) for k, v in D.items()})

@@ -1,0 +1,23 @@
+# code|zh|en|seat_zh|seat_en|region_zh|region_en|since|since_zh|since_en|old_zh|old_en|name_zh|name_en
+63000|台北市|Taipei City|信义区|Xinyi|北部|North|1875|清代台北府设治|Seat of Taipei Prefecture|大加蚋、艋舺、大稻埕|Monga, Twatutia|“台湾之北”；1967年升直辖市。|'North of Taiwan'; a special municipality since 1967.
+65000|新北市|New Taipei City|板桥区|Banqiao|北部|North|1723|淡水厅管辖|Under Tamsui sub-prefecture|台北县|Taipei County|2010年由台北县改制。|Upgraded from Taipei County in 2010.
+10017|基隆市|Keelung City|中正区|Zhongzheng|北部|North|1723|淡水厅管辖|Under Tamsui sub-prefecture|鸡笼|Kelang|1875年改“鸡笼”为“基隆”。|'Kelang' became Keelung in 1875.
+68000|桃园市|Taoyuan City|桃园区|Taoyuan|北部|North|1723|淡水厅管辖|Under Tamsui sub-prefecture|桃仔园|Toahng|以桃花园得名；2014年升直辖市。|Named for peach gardens; upgraded in 2014.
+10018|新竹市|Hsinchu City|北区|North District|北部|North|1723|淡水厅（厅治后设竹堑）|Seat of Tamsui sub-prefecture|竹堑|Teckcham|1875年设新竹县时得名。|Named when the county was formed in 1875.
+10004|新竹县|Hsinchu County|竹北市|Zhubei|北部|North|1723|淡水厅管辖|Under Tamsui sub-prefecture|竹堑|Teckcham|客家人口比例高。|A strongly Hakka county.
+10005|苗栗县|Miaoli County|苗栗市|Miaoli|中部|Centre|1723|淡水厅管辖，1887设苗栗县|Tamsui; county in 1887|猫里|Balli|名称源自道卡斯语。|From the Taokas language.
+66000|台中市|Taichung City|西屯区|Xitun|中部|Centre|1723|彰化县管辖|Under Changhua County|大墩|Toatun|“台湾中部”；2010年县市合并升格。|'Central Taiwan'; merged and upgraded in 2010.
+10007|彰化县|Changhua County|彰化市|Changhua|中部|Centre|1723|设彰化县|Changhua County formed|半线|Puansoa|取“彰显皇化”之意。|'To display imperial civilisation'.
+10008|南投县|Nantou County|南投市|Nantou|中部|Centre|1723|彰化县管辖|Under Changhua County|南投社|Nantou village|台湾唯一不靠海的县。|The only landlocked county.
+10009|云林县|Yunlin County|斗六市|Douliu|中部|Centre|1684|诸罗县管辖，1887设云林县|Zhuluo; county in 1887|斗六门、笨港|Douliu, Ponkan|农业大县。|A major farm county.
+10020|嘉义市|Chiayi City|东区|East District|南部|South|1684|诸罗县|Zhuluo County|诸罗山|Tirosen|1787年改名“嘉义”。|Renamed in 1787.
+10010|嘉义县|Chiayi County|太保市|Taibao|南部|South|1684|诸罗县|Zhuluo County|诸罗|Tirosen|阿里山所在。|Home of Alishan.
+67000|台南市|Tainan City|安平区、新营区|Anping and Xinying|南部|South|1684|台湾府与台湾县|Prefecture and Taiwan County|大员、赤崁、承天府|Tayouan, Sakam|台湾最早的行政中心。|The island's oldest capital.
+64000|高雄市|Kaohsiung City|苓雅区、凤山区|Lingya and Fengshan|南部|South|1684|凤山县|Fengshan County|打狗、凤山|Takow, Fongshan|1920年改“打狗”为“高雄”。|'Takow' became Takao (Kaohsiung) in 1920.
+10013|屏东县|Pingtung County|屏东市|Pingtung|南部|South|1684|凤山县管辖|Under Fengshan County|阿猴、琅𤩝|Akau, Longkiau|台湾最南端。|Taiwan's southern tip.
+10002|宜兰县|Yilan County|宜兰市|Yilan|东部|East|1812|设噶玛兰厅|Kavalan sub-prefecture|噶玛兰|Kavalan|1875年改宜兰县。|Became Yilan County in 1875.
+10015|花莲县|Hualien County|花莲市|Hualien|东部|East|1875|卑南厅管辖|Under Pilam sub-prefecture|奇莱|Kilai|溪水奔流入海“洄澜”得名。|Named for swirling river mouths.
+10014|台东县|Taitung County|台东市|Taitung|东部|East|1875|设卑南厅|Pilam sub-prefecture|卑南、宝桑|Pilam, Posong|1887年改台东直隶州。|Became Taitung Department in 1887.
+10016|澎湖县|Penghu County|马公市|Magong|离岛|Islands|1281|元设巡检司（年份有异说）|Yuan post (date debated)|平湖、西瀛|Pescadores|早于台湾本岛纳入行政。|Administered before the main island.
+09020|金门县|Kinmen County|金城镇|Jincheng|离岛|Islands|1915|设金门县|Kinmen County formed|浯洲|Wuzhou|中华民国福建省辖；明清属同安县。|In the ROC's Fujian; once part of Tong'an.
+09007|连江县（马祖）|Lienchiang (Matsu)|南竿乡|Nangan|离岛|Islands|1953|1949后治理马祖列岛|Matsu governed separately after 1949|马祖列岛|Matsu Islands|与对岸连江县同名。|Shares its name with the county across the water.

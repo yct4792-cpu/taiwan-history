@@ -1,0 +1,29 @@
+# old_zh|old_en|new_zh|new_en|lon|lat|note_zh|note_en
+大员|Tayouan|台南安平|Anping, Tainan|120.16|23.00|“台湾”一名可能由此而来。|The name 'Taiwan' may come from it.
+赤崁|Sakam|台南市区|Central Tainan|120.20|22.997|原为西拉雅社名地区。|Once Siraya land.
+鸡笼|Kelang|基隆|Keelung|121.74|25.13|1875年改名基隆，取“基地昌隆”。|Renamed in 1875.
+滬尾|Hobe|淡水|Tamsui|121.44|25.17|清代开港名称。|Its treaty-port name.
+打狗|Takow|高雄|Kaohsiung|120.28|22.62|1920年日本人改为高雄。|Renamed by Japan in 1920.
+艋舺|Banka|台北万华|Wanhua, Taipei|121.50|25.035|平埔语“独木舟”之意。|From a word for canoe.
+大稻埕|Twatutia|台北大同区|Datong, Taipei|121.51|25.056|以晒谷场得名。|Named for rice-drying yards.
+竹堑|Teckcham|新竹|Hsinchu|120.97|24.80|道卡斯族社名。|A Taokas village name.
+诸罗|Tirosen|嘉义|Chiayi|120.45|23.48|1787年改名。|Renamed in 1787.
+笨港|Ponkan|北港一带|Beigang|120.30|23.57|早期港口，后因水患分迁。|Early port split by floods.
+阿猴|Akau|屏东|Pingtung|120.49|22.67|1920年改名。|Renamed in 1920.
+葛玛兰|Kavalan|宜兰|Yilan|121.75|24.75|噶玛兰族之地。|Land of the Kavalan.
+奇莱|Kilai|花莲|Hualien|121.61|23.98|撒奇莱雅与阿美族地区。|Sakizaya and Amis land.
+宝桑|Posong|台东市|Taitung City|121.15|22.75|清代称卑南。|Also called Pilam.
+琅𤩝|Longkiau|恒春|Hengchun|120.74|22.00|1875年设恒春县。|Made Hengchun County in 1875.
+大墩|Toatun|台中市区|Central Taichung|120.68|24.14|清末规划为省城。|Planned as the Qing capital.
+半线|Puansoa|彰化|Changhua|120.54|24.08|平埔社名。|A Plains village name.
+埔里社|Posia|埔里|Puli|120.97|23.97|地理中心一带。|Near the island's centre.
+猫里|Balli|苗栗|Miaoli|120.82|24.56|道卡斯语音译。|From the Taokas language.
+桃仔园|Toahng|桃园|Taoyuan|121.30|24.99|种桃得名。|Named for peach orchards.
+枋桥|Pangkio|板桥|Banqiao|121.46|25.01|林家园邸所在。|Home of the Lin family garden.
+水返脚|Chui-tng-kha|汐止|Xizhi|121.66|25.07|潮水至此而返。|Where the tide turned back.
+阿公店|A-kong-tiam|冈山|Gangshan|120.30|22.79|旧地名。|An old market name.
+蕃薯寮|Han-tsi-liao|旗山|Qishan|120.48|22.89|1920年改名。|Renamed in 1920.
+噍吧哖|Tapani|玉井|Yujing|120.46|23.12|1915年事件地。|Site of the 1915 rising.
+妈宫|Makung|马公|Magong|119.57|23.57|因天后宫得名。|Named for the Mazu temple.
+草山|Grass Mountain|阳明山|Yangmingshan|121.55|25.17|1950年改名。|Renamed in 1950.
+埤头|Pitow|凤山|Fengshan|120.36|22.63|清代凤山县新城。|New seat of Fengshan County.
